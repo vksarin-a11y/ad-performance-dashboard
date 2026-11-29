@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261101",
-    "mtd_end": "20261127",
+    "mtd_end": "20261128",
     "prev_month_start": "20261001",
     "prev_month_end": "20261031"
   },
-  "updated_at": "2026-11-29T04:04:06.850Z",
+  "updated_at": "2026-11-29T05:04:06.825Z",
   "metrics": {
-    "spend": 2170.13,
-    "impressions": 11306,
-    "clicks": 654,
-    "conversions": 51.8,
+    "spend": 2206.59,
+    "impressions": 11585,
+    "clicks": 667,
+    "conversions": 57.8,
     "phone_calls": 0,
-    "cpc": 3.32,
-    "cost_per_conversion": 41.89
+    "cpc": 3.31,
+    "cost_per_conversion": 38.18
   },
   "previous_month": {
     "spend": 2494.16,
@@ -29,38 +29,38 @@
     "cost_per_conversion": 22.96
   },
   "comparison_pct": {
-    "spend": -12.99,
-    "impressions": -47.88,
-    "clicks": -30.28,
-    "conversions": -52.32,
+    "spend": -11.53,
+    "impressions": -46.6,
+    "clicks": -28.89,
+    "conversions": -46.8,
     "phone_calls": -100
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "AICG | P.Max | Combined",
-      "spend": 892.44,
-      "impressions": 8750,
-      "clicks": 274,
+      "spend": 912.76,
+      "impressions": 9005,
+      "clicks": 281,
       "conversions": 5,
       "phone_calls": 0,
-      "cpc": 3.26,
-      "cost_per_conversion": 178.49
+      "cpc": 3.25,
+      "cost_per_conversion": 182.55
     },
     {
       "name": "AICG | Search | Branded",
-      "spend": 719,
-      "impressions": 763,
-      "clicks": 238,
-      "conversions": 42.8,
+      "spend": 735.14,
+      "impressions": 781,
+      "clicks": 244,
+      "conversions": 48.8,
       "phone_calls": 0,
-      "cpc": 3.02,
-      "cost_per_conversion": 16.8
+      "cpc": 3.01,
+      "cost_per_conversion": 15.06
     },
     {
       "name": "AICG | Search | Education & Membership",
       "spend": 451.4,
-      "impressions": 1048,
+      "impressions": 1054,
       "clicks": 90,
       "conversions": 4,
       "phone_calls": 0,
@@ -349,6 +349,16 @@
         "phone_calls": 0,
         "cpc": 1.96,
         "cost_per_conversion": 0
+      },
+      {
+        "day": 28,
+        "spend": 36.46,
+        "impressions": 279,
+        "clicks": 13,
+        "conversions": 6,
+        "phone_calls": 0,
+        "cpc": 2.8,
+        "cost_per_conversion": 6.08
       }
     ],
     "last_month": [
