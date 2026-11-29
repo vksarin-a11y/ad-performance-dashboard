@@ -9,15 +9,15 @@
     "prev_month_start": "20261001",
     "prev_month_end": "20261031"
   },
-  "updated_at": "2026-11-29T01:32:19.398Z",
+  "updated_at": "2026-11-29T02:32:18.067Z",
   "metrics": {
     "spend": 21557.65,
     "impressions": 85310,
     "clicks": 5554,
-    "conversions": 425.12,
+    "conversions": 426.12,
     "phone_calls": 0,
     "cpc": 3.88,
-    "cost_per_conversion": 50.71
+    "cost_per_conversion": 50.59
   },
   "previous_month": {
     "spend": 21221.55,
@@ -32,7 +32,7 @@
     "spend": 1.58,
     "impressions": 10.66,
     "clicks": 5.71,
-    "conversions": 2.74,
+    "conversions": 2.98,
     "phone_calls": null
   },
   "recommendation": "Performance is roughly in line with last month.",
@@ -72,10 +72,10 @@
       "spend": 2936.93,
       "impressions": 4475,
       "clicks": 595,
-      "conversions": 60.99,
+      "conversions": 61.99,
       "phone_calls": 0,
       "cpc": 4.94,
-      "cost_per_conversion": 48.16
+      "cost_per_conversion": 47.38
     },
     {
       "name": "RSA | Performance Max",
@@ -365,10 +365,10 @@
         "spend": 936.64,
         "impressions": 2518,
         "clicks": 216,
-        "conversions": 16.37,
+        "conversions": 17.37,
         "phone_calls": 0,
         "cpc": 4.34,
-        "cost_per_conversion": 57.21
+        "cost_per_conversion": 53.91
       },
       {
         "day": 26,
