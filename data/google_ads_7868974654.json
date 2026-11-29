@@ -9,15 +9,15 @@
     "prev_month_start": "20261001",
     "prev_month_end": "20261031"
   },
-  "updated_at": "2026-11-29T08:32:19.857Z",
+  "updated_at": "2026-11-29T09:32:18.022Z",
   "metrics": {
     "spend": 22146.41,
     "impressions": 87469,
     "clicks": 5708,
-    "conversions": 439.12,
+    "conversions": 441.12,
     "phone_calls": 0,
     "cpc": 3.88,
-    "cost_per_conversion": 50.43
+    "cost_per_conversion": 50.2
   },
   "previous_month": {
     "spend": 21221.55,
@@ -32,7 +32,7 @@
     "spend": 4.36,
     "impressions": 13.46,
     "clicks": 8.64,
-    "conversions": 6.12,
+    "conversions": 6.6,
     "phone_calls": null
   },
   "recommendation": "Performance is roughly in line with last month.",
@@ -62,20 +62,20 @@
       "spend": 3443.61,
       "impressions": 10233,
       "clicks": 679,
-      "conversions": 63.96,
+      "conversions": 64.96,
       "phone_calls": 0,
       "cpc": 5.07,
-      "cost_per_conversion": 53.84
+      "cost_per_conversion": 53.01
     },
     {
       "name": "RCG | Search",
       "spend": 2962.56,
       "impressions": 4578,
       "clicks": 604,
-      "conversions": 61.99,
+      "conversions": 62.99,
       "phone_calls": 0,
       "cpc": 4.9,
-      "cost_per_conversion": 47.79
+      "cost_per_conversion": 47.03
     },
     {
       "name": "RSA | Performance Max",
@@ -225,10 +225,10 @@
         "spend": 880.73,
         "impressions": 3305,
         "clicks": 235,
-        "conversions": 12.51,
+        "conversions": 13.51,
         "phone_calls": 0,
         "cpc": 3.75,
-        "cost_per_conversion": 70.42
+        "cost_per_conversion": 65.2
       },
       {
         "day": 12,
@@ -365,10 +365,10 @@
         "spend": 936.64,
         "impressions": 2518,
         "clicks": 216,
-        "conversions": 17.37,
+        "conversions": 18.37,
         "phone_calls": 0,
         "cpc": 4.34,
-        "cost_per_conversion": 53.91
+        "cost_per_conversion": 50.98
       },
       {
         "day": 26,
