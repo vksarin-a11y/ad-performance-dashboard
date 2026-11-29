@@ -9,15 +9,15 @@
     "prev_month_start": "20261001",
     "prev_month_end": "20261031"
   },
-  "updated_at": "2026-11-29T10:21:12.765Z",
+  "updated_at": "2026-11-29T11:21:11.654Z",
   "metrics": {
-    "spend": 4670.38,
+    "spend": 4668.81,
     "impressions": 76903,
-    "clicks": 1551,
+    "clicks": 1550,
     "conversions": 158,
     "phone_calls": 24,
     "cpc": 3.01,
-    "cost_per_conversion": 29.56
+    "cost_per_conversion": 29.55
   },
   "previous_month": {
     "spend": 5891.33,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 23.47
   },
   "comparison_pct": {
-    "spend": -20.72,
+    "spend": -20.75,
     "impressions": -15.13,
-    "clicks": -12.96,
+    "clicks": -13.02,
     "conversions": -37.05,
     "phone_calls": 166.67
   },
@@ -78,16 +78,6 @@
       "cost_per_conversion": 11.05
     },
     {
-      "name": "P.Max - Same Day Crown (Update)",
-      "spend": 488.61,
-      "impressions": 31141,
-      "clicks": 453,
-      "conversions": 24,
-      "phone_calls": 0,
-      "cpc": 1.08,
-      "cost_per_conversion": 20.36
-    },
-    {
       "name": "RB - Call Only Campaign",
       "spend": 487.18,
       "impressions": 424,
@@ -96,6 +86,16 @@
       "phone_calls": 21,
       "cpc": 10.37,
       "cost_per_conversion": 28.66
+    },
+    {
+      "name": "P.Max - Same Day Crown (Update)",
+      "spend": 487.04,
+      "impressions": 31141,
+      "clicks": 452,
+      "conversions": 24,
+      "phone_calls": 0,
+      "cpc": 1.08,
+      "cost_per_conversion": 20.29
     },
     {
       "name": "RB - Same Day Crowns",
@@ -292,13 +292,13 @@
       },
       {
         "day": 23,
-        "spend": 252.01,
+        "spend": 250.44,
         "impressions": 1738,
-        "clicks": 61,
+        "clicks": 60,
         "conversions": 5,
         "phone_calls": 1,
-        "cpc": 4.13,
-        "cost_per_conversion": 50.4
+        "cpc": 4.17,
+        "cost_per_conversion": 50.09
       },
       {
         "day": 24,
