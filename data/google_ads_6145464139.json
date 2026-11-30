@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261101",
-    "mtd_end": "20261128",
+    "mtd_end": "20261129",
     "prev_month_start": "20261001",
     "prev_month_end": "20261031"
   },
-  "updated_at": "2026-11-30T04:04:09.647Z",
+  "updated_at": "2026-11-30T05:04:08.452Z",
   "metrics": {
-    "spend": 2206.59,
-    "impressions": 11585,
-    "clicks": 667,
-    "conversions": 57.8,
+    "spend": 2242.52,
+    "impressions": 11866,
+    "clicks": 681,
+    "conversions": 66.8,
     "phone_calls": 0,
-    "cpc": 3.31,
-    "cost_per_conversion": 38.18
+    "cpc": 3.29,
+    "cost_per_conversion": 33.57
   },
   "previous_month": {
     "spend": 2494.16,
@@ -29,43 +29,43 @@
     "cost_per_conversion": 22.96
   },
   "comparison_pct": {
-    "spend": -11.53,
-    "impressions": -46.6,
-    "clicks": -28.89,
-    "conversions": -46.8,
+    "spend": -10.09,
+    "impressions": -45.3,
+    "clicks": -27.4,
+    "conversions": -38.51,
     "phone_calls": -100
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "AICG | P.Max | Combined",
-      "spend": 912.76,
-      "impressions": 9005,
-      "clicks": 281,
+      "spend": 929.43,
+      "impressions": 9235,
+      "clicks": 286,
       "conversions": 5,
       "phone_calls": 0,
       "cpc": 3.25,
-      "cost_per_conversion": 182.55
+      "cost_per_conversion": 185.89
     },
     {
       "name": "AICG | Search | Branded",
-      "spend": 735.14,
-      "impressions": 781,
-      "clicks": 244,
-      "conversions": 48.8,
+      "spend": 738.18,
+      "impressions": 800,
+      "clicks": 251,
+      "conversions": 57.8,
       "phone_calls": 0,
-      "cpc": 3.01,
-      "cost_per_conversion": 15.06
+      "cpc": 2.94,
+      "cost_per_conversion": 12.77
     },
     {
       "name": "AICG | Search | Education & Membership",
-      "spend": 451.4,
-      "impressions": 1054,
-      "clicks": 90,
+      "spend": 467.61,
+      "impressions": 1086,
+      "clicks": 92,
       "conversions": 4,
       "phone_calls": 0,
-      "cpc": 5.02,
-      "cost_per_conversion": 112.85
+      "cpc": 5.08,
+      "cost_per_conversion": 116.9
     },
     {
       "name": "AICG | Search | What is Clinical Governance",
@@ -359,6 +359,16 @@
         "phone_calls": 0,
         "cpc": 2.8,
         "cost_per_conversion": 6.08
+      },
+      {
+        "day": 29,
+        "spend": 35.93,
+        "impressions": 281,
+        "clicks": 14,
+        "conversions": 9,
+        "phone_calls": 0,
+        "cpc": 2.57,
+        "cost_per_conversion": 3.99
       }
     ],
     "last_month": [
