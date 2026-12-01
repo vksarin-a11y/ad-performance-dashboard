@@ -4,12 +4,12 @@
   "account_manager": "Pisey",
   "platform": "google_ads",
   "period": {
-    "mtd_start": "20261101",
-    "mtd_end": "20261129",
-    "prev_month_start": "20261001",
-    "prev_month_end": "20261031"
+    "mtd_start": "20261201",
+    "mtd_end": "20261130",
+    "prev_month_start": "20261101",
+    "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-01T04:06:32.538Z",
+  "updated_at": "2026-12-01T05:06:32.927Z",
   "metrics": {
     "spend": 0,
     "impressions": 0,
