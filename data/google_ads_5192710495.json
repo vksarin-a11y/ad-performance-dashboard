@@ -9,7 +9,7 @@
     "prev_month_start": "20261001",
     "prev_month_end": "20261031"
   },
-  "updated_at": "2026-12-01T02:02:48.720Z",
+  "updated_at": "2026-12-01T03:02:49.995Z",
   "metrics": {
     "spend": 1510.93,
     "impressions": 9114,
@@ -78,7 +78,7 @@
       "cost_per_conversion": 56.04
     },
     {
-      "name": "RB - PMax | Kids Dentistry(NOV11)",
+      "name": "RB - PMax | Kids Dentistry",
       "spend": 28.96,
       "impressions": 1155,
       "clicks": 24,
