@@ -9,15 +9,15 @@
     "prev_month_start": "20261001",
     "prev_month_end": "20261031"
   },
-  "updated_at": "2026-12-01T03:32:20.999Z",
+  "updated_at": "2026-12-01T04:32:19.386Z",
   "metrics": {
     "spend": 22958.86,
     "impressions": 89638,
     "clicks": 5899,
-    "conversions": 468.46,
+    "conversions": 469.46,
     "phone_calls": 0,
     "cpc": 3.89,
-    "cost_per_conversion": 49.01
+    "cost_per_conversion": 48.9
   },
   "previous_month": {
     "spend": 21221.55,
@@ -32,7 +32,7 @@
     "spend": 8.19,
     "impressions": 16.28,
     "clicks": 12.28,
-    "conversions": 12.94,
+    "conversions": 13.18,
     "phone_calls": null
   },
   "recommendation": "Performance is roughly in line with last month.",
@@ -42,10 +42,10 @@
       "spend": 4570.01,
       "impressions": 23272,
       "clicks": 1283,
-      "conversions": 74.59,
+      "conversions": 75.59,
       "phone_calls": 0,
       "cpc": 3.56,
-      "cost_per_conversion": 61.27
+      "cost_per_conversion": 60.45
     },
     {
       "name": "RSA | Search",
@@ -405,10 +405,10 @@
         "spend": 812.53,
         "impressions": 2173,
         "clicks": 191,
-        "conversions": 15,
+        "conversions": 16,
         "phone_calls": 0,
         "cpc": 4.25,
-        "cost_per_conversion": 54.17
+        "cost_per_conversion": 50.78
       }
     ],
     "last_month": [
