@@ -9,30 +9,30 @@
     "prev_month_start": "20261001",
     "prev_month_end": "20261031"
   },
-  "updated_at": "2026-12-01T02:32:19.287Z",
+  "updated_at": "2026-12-01T03:32:20.999Z",
   "metrics": {
     "spend": 22958.86,
     "impressions": 89638,
     "clicks": 5899,
-    "conversions": 467.46,
+    "conversions": 468.46,
     "phone_calls": 0,
     "cpc": 3.89,
-    "cost_per_conversion": 49.11
+    "cost_per_conversion": 49.01
   },
   "previous_month": {
     "spend": 21221.55,
     "impressions": 77091,
     "clicks": 5254,
-    "conversions": 413.79,
+    "conversions": 414.79,
     "phone_calls": 0,
     "cpc": 4.04,
-    "cost_per_conversion": 51.29
+    "cost_per_conversion": 51.16
   },
   "comparison_pct": {
     "spend": 8.19,
     "impressions": 16.28,
     "clicks": 12.28,
-    "conversions": 12.97,
+    "conversions": 12.94,
     "phone_calls": null
   },
   "recommendation": "Performance is roughly in line with last month.",
@@ -82,10 +82,10 @@
       "spend": 2955.58,
       "impressions": 8820,
       "clicks": 681,
-      "conversions": 64.88,
+      "conversions": 65.88,
       "phone_calls": 0,
       "cpc": 4.34,
-      "cost_per_conversion": 45.56
+      "cost_per_conversion": 44.86
     },
     {
       "name": "Bundle | Search",
@@ -205,10 +205,10 @@
         "spend": 956.41,
         "impressions": 3429,
         "clicks": 229,
-        "conversions": 22.26,
+        "conversions": 23.26,
         "phone_calls": 0,
         "cpc": 4.18,
-        "cost_per_conversion": 42.97
+        "cost_per_conversion": 41.12
       },
       {
         "day": 10,
@@ -717,10 +717,10 @@
         "spend": 428.36,
         "impressions": 3170,
         "clicks": 138,
-        "conversions": 13.29,
+        "conversions": 14.29,
         "phone_calls": 0,
         "cpc": 3.1,
-        "cost_per_conversion": 32.24
+        "cost_per_conversion": 29.98
       }
     ],
     "mtd_phone_calls": 0,
