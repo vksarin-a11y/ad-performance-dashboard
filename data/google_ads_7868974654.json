@@ -9,30 +9,30 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-02T11:32:19.801Z",
+  "updated_at": "2026-12-02T12:32:22.091Z",
   "metrics": {
     "spend": 795,
     "impressions": 2422,
     "clicks": 182,
-    "conversions": 10.64,
+    "conversions": 10.81,
     "phone_calls": 0,
     "cpc": 4.37,
-    "cost_per_conversion": 74.72
+    "cost_per_conversion": 73.54
   },
   "previous_month": {
     "spend": 23821.19,
     "impressions": 92259,
     "clicks": 6095,
-    "conversions": 485.74,
+    "conversions": 487.57,
     "phone_calls": 0,
     "cpc": 3.91,
-    "cost_per_conversion": 49.04
+    "cost_per_conversion": 48.86
   },
   "comparison_pct": {
     "spend": -96.66,
     "impressions": -97.37,
     "clicks": -97.01,
-    "conversions": -97.81,
+    "conversions": -97.78,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -102,10 +102,10 @@
       "spend": 55.8,
       "impressions": 344,
       "clicks": 11,
-      "conversions": 1.92,
+      "conversions": 2.09,
       "phone_calls": 0,
       "cpc": 5.07,
-      "cost_per_conversion": 29.1
+      "cost_per_conversion": 26.74
     },
     {
       "name": "Security | Search",
@@ -125,10 +125,10 @@
         "spend": 795,
         "impressions": 2422,
         "clicks": 182,
-        "conversions": 10.64,
+        "conversions": 10.81,
         "phone_calls": 0,
         "cpc": 4.37,
-        "cost_per_conversion": 74.69
+        "cost_per_conversion": 73.52
       }
     ],
     "last_month": [
@@ -287,10 +287,10 @@
         "spend": 763.43,
         "impressions": 2663,
         "clicks": 193,
-        "conversions": 19.88,
+        "conversions": 20.88,
         "phone_calls": 0,
         "cpc": 3.96,
-        "cost_per_conversion": 38.4
+        "cost_per_conversion": 36.57
       },
       {
         "day": 17,
@@ -427,10 +427,10 @@
         "spend": 862.33,
         "impressions": 2621,
         "clicks": 196,
-        "conversions": 14.39,
+        "conversions": 15.22,
         "phone_calls": 0,
         "cpc": 4.4,
-        "cost_per_conversion": 59.93
+        "cost_per_conversion": 56.66
       }
     ],
     "mtd_phone_calls": 0,
