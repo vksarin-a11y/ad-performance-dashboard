@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261130",
+    "mtd_end": "20261201",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-02T04:02:47.791Z",
+  "updated_at": "2026-12-02T05:02:48.073Z",
   "metrics": {
-    "spend": 0,
-    "impressions": 0,
-    "clicks": 0,
-    "conversions": 0,
+    "spend": 45.03,
+    "impressions": 443,
+    "clicks": 10,
+    "conversions": 3,
     "phone_calls": 0,
-    "cpc": 0,
-    "cost_per_conversion": 0
+    "cpc": 4.5,
+    "cost_per_conversion": 15.01
   },
   "previous_month": {
     "spend": 1519.54,
@@ -29,16 +29,78 @@
     "cost_per_conversion": 21.1
   },
   "comparison_pct": {
-    "spend": -100,
-    "impressions": -100,
-    "clicks": -100,
-    "conversions": -100,
+    "spend": -97.04,
+    "impressions": -95.21,
+    "clicks": -97.1,
+    "conversions": -95.83,
     "phone_calls": -100
   },
   "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
-  "campaigns": [],
+  "campaigns": [
+    {
+      "name": "RB - Brand & General Dentistry",
+      "spend": 24.24,
+      "impressions": 65,
+      "clicks": 6,
+      "conversions": 3,
+      "phone_calls": 0,
+      "cpc": 4.04,
+      "cost_per_conversion": 8.08
+    },
+    {
+      "name": "RB - PMax | General Dentistry",
+      "spend": 16.52,
+      "impressions": 352,
+      "clicks": 3,
+      "conversions": 0,
+      "phone_calls": 0,
+      "cpc": 5.51,
+      "cost_per_conversion": 0
+    },
+    {
+      "name": "RB - Search l Kids Dentistry",
+      "spend": 4.27,
+      "impressions": 9,
+      "clicks": 1,
+      "conversions": 0,
+      "phone_calls": 0,
+      "cpc": 4.27,
+      "cost_per_conversion": 0
+    },
+    {
+      "name": "RB - PMax | Kids Dentistry",
+      "spend": 0,
+      "impressions": 15,
+      "clicks": 0,
+      "conversions": 0,
+      "phone_calls": 0,
+      "cpc": 0,
+      "cost_per_conversion": 0
+    },
+    {
+      "name": "RB - PMax | Services",
+      "spend": 0,
+      "impressions": 2,
+      "clicks": 0,
+      "conversions": 0,
+      "phone_calls": 0,
+      "cpc": 0,
+      "cost_per_conversion": 0
+    }
+  ],
   "daily": {
-    "this_month": [],
+    "this_month": [
+      {
+        "day": 1,
+        "spend": 45.03,
+        "impressions": 443,
+        "clicks": 10,
+        "conversions": 3,
+        "phone_calls": 0,
+        "cpc": 4.5,
+        "cost_per_conversion": 15.01
+      }
+    ],
     "last_month": [
       {
         "day": 2,
