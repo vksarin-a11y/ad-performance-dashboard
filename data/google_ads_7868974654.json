@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-03T13:32:19.334Z",
+  "updated_at": "2026-12-03T14:32:21.255Z",
   "metrics": {
     "spend": 1591.17,
     "impressions": 4374,
     "clicks": 370,
-    "conversions": 24,
+    "conversions": 26,
     "phone_calls": 0,
     "cpc": 4.3,
-    "cost_per_conversion": 66.3
+    "cost_per_conversion": 61.2
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -93.32,
     "impressions": -95.26,
     "clicks": -93.93,
-    "conversions": -95.15,
+    "conversions": -94.74,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -62,20 +62,20 @@
       "spend": 255.12,
       "impressions": 333,
       "clicks": 45,
-      "conversions": 3.73,
+      "conversions": 4.73,
       "phone_calls": 0,
       "cpc": 5.67,
-      "cost_per_conversion": 68.44
+      "cost_per_conversion": 53.96
     },
     {
       "name": "RSA | Performance Max",
       "spend": 195.57,
       "impressions": 602,
       "clicks": 47,
-      "conversions": 5,
+      "conversions": 6,
       "phone_calls": 0,
       "cpc": 4.16,
-      "cost_per_conversion": 39.11
+      "cost_per_conversion": 32.59
     },
     {
       "name": "RCG | Performance Max",
@@ -135,10 +135,10 @@
         "spend": 796.17,
         "impressions": 1952,
         "clicks": 188,
-        "conversions": 9.19,
+        "conversions": 11.19,
         "phone_calls": 0,
         "cpc": 4.23,
-        "cost_per_conversion": 86.64
+        "cost_per_conversion": 71.15
       }
     ],
     "last_month": [
