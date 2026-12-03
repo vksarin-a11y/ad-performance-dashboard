@@ -9,7 +9,7 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-03T07:32:19.109Z",
+  "updated_at": "2026-12-03T08:32:19.183Z",
   "metrics": {
     "spend": 1591.19,
     "impressions": 4375,
@@ -23,16 +23,16 @@
     "spend": 23821.19,
     "impressions": 92259,
     "clicks": 6095,
-    "conversions": 490.65,
+    "conversions": 492.65,
     "phone_calls": 0,
     "cpc": 3.91,
-    "cost_per_conversion": 48.55
+    "cost_per_conversion": 48.35
   },
   "comparison_pct": {
     "spend": -93.32,
     "impressions": -95.26,
     "clicks": -93.93,
-    "conversions": -95.52,
+    "conversions": -95.53,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -377,10 +377,10 @@
         "spend": 792.07,
         "impressions": 2429,
         "clicks": 175,
-        "conversions": 13.73,
+        "conversions": 14.73,
         "phone_calls": 0,
         "cpc": 4.53,
-        "cost_per_conversion": 57.69
+        "cost_per_conversion": 53.77
       },
       {
         "day": 25,
@@ -417,10 +417,10 @@
         "spend": 588.72,
         "impressions": 2158,
         "clicks": 154,
-        "conversions": 16.35,
+        "conversions": 17.35,
         "phone_calls": 0,
         "cpc": 3.82,
-        "cost_per_conversion": 36.01
+        "cost_per_conversion": 33.93
       },
       {
         "day": 29,
