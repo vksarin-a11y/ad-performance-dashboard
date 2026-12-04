@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261202",
+    "mtd_end": "20261203",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-04T04:44:26.509Z",
+  "updated_at": "2026-12-04T05:44:25.114Z",
   "metrics": {
-    "spend": 400.3,
-    "impressions": 716,
-    "clicks": 152,
-    "conversions": 12,
+    "spend": 593.51,
+    "impressions": 1109,
+    "clicks": 234,
+    "conversions": 18,
     "phone_calls": 1,
-    "cpc": 2.63,
-    "cost_per_conversion": 33.36
+    "cpc": 2.54,
+    "cost_per_conversion": 32.97
   },
   "previous_month": {
     "spend": 3544.75,
@@ -29,53 +29,53 @@
     "cost_per_conversion": 49.23
   },
   "comparison_pct": {
-    "spend": -88.71,
-    "impressions": -90.26,
-    "clicks": -87.78,
-    "conversions": -83.33,
+    "spend": -83.26,
+    "impressions": -84.92,
+    "clicks": -81.19,
+    "conversions": -75,
     "phone_calls": -80
   },
   "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
   "campaigns": [
     {
       "name": "RB - Search l Dental Check Up & Clean",
-      "spend": 156.35,
-      "impressions": 284,
-      "clicks": 34,
-      "conversions": 3,
+      "spend": 227.11,
+      "impressions": 485,
+      "clicks": 68,
+      "conversions": 6,
       "phone_calls": 0,
-      "cpc": 4.6,
-      "cost_per_conversion": 52.12
+      "cpc": 3.34,
+      "cost_per_conversion": 37.85
     },
     {
       "name": "RB - Search l Dental Location (New)",
-      "spend": 132.69,
-      "impressions": 240,
-      "clicks": 51,
-      "conversions": 5,
+      "spend": 198.15,
+      "impressions": 378,
+      "clicks": 79,
+      "conversions": 7,
       "phone_calls": 0,
-      "cpc": 2.6,
-      "cost_per_conversion": 26.54
+      "cpc": 2.51,
+      "cost_per_conversion": 28.31
     },
     {
       "name": "RB - Search l Dental Implants (10Aug)",
-      "spend": 76.83,
-      "impressions": 108,
-      "clicks": 33,
+      "spend": 116.12,
+      "impressions": 133,
+      "clicks": 43,
       "conversions": 2,
       "phone_calls": 0,
-      "cpc": 2.33,
-      "cost_per_conversion": 38.41
+      "cpc": 2.7,
+      "cost_per_conversion": 58.06
     },
     {
       "name": "RB -  Search l Dental Crowns",
-      "spend": 34.43,
-      "impressions": 84,
-      "clicks": 34,
-      "conversions": 2,
+      "spend": 52.13,
+      "impressions": 113,
+      "clicks": 44,
+      "conversions": 3,
       "phone_calls": 1,
-      "cpc": 1.01,
-      "cost_per_conversion": 17.22
+      "cpc": 1.18,
+      "cost_per_conversion": 17.38
     }
   ],
   "daily": {
@@ -99,6 +99,16 @@
         "phone_calls": 0,
         "cpc": 2.63,
         "cost_per_conversion": 110.54
+      },
+      {
+        "day": 3,
+        "spend": 193.21,
+        "impressions": 393,
+        "clicks": 82,
+        "conversions": 6,
+        "phone_calls": 0,
+        "cpc": 2.36,
+        "cost_per_conversion": 32.2
       }
     ],
     "last_month": [
