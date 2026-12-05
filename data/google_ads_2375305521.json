@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261203",
+    "mtd_end": "20261204",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-05T04:20:21.718Z",
+  "updated_at": "2026-12-05T05:20:20.597Z",
   "metrics": {
-    "spend": 125.47,
-    "impressions": 6073,
-    "clicks": 218,
+    "spend": 148.45,
+    "impressions": 7172,
+    "clicks": 259,
     "conversions": 2,
     "phone_calls": 0,
-    "cpc": 0.58,
-    "cost_per_conversion": 62.73
+    "cpc": 0.57,
+    "cost_per_conversion": 74.22
   },
   "previous_month": {
     "spend": 609.97,
@@ -29,33 +29,33 @@
     "cost_per_conversion": 50.83
   },
   "comparison_pct": {
-    "spend": -79.43,
-    "impressions": -88.84,
-    "clicks": -75.48,
+    "spend": -75.66,
+    "impressions": -86.82,
+    "clicks": -70.87,
     "conversions": -83.33,
     "phone_calls": -100
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
-      "name": "P.Max - Mississauga",
-      "spend": 63.22,
-      "impressions": 2936,
-      "clicks": 106,
+      "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
+      "spend": 76.75,
+      "impressions": 4168,
+      "clicks": 148,
       "conversions": 1,
       "phone_calls": 0,
-      "cpc": 0.6,
-      "cost_per_conversion": 63.22
+      "cpc": 0.52,
+      "cost_per_conversion": 76.75
     },
     {
-      "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
-      "spend": 62.24,
-      "impressions": 3137,
-      "clicks": 112,
+      "name": "P.Max - Mississauga",
+      "spend": 71.69,
+      "impressions": 3004,
+      "clicks": 111,
       "conversions": 1,
       "phone_calls": 0,
-      "cpc": 0.56,
-      "cost_per_conversion": 62.24
+      "cpc": 0.65,
+      "cost_per_conversion": 71.69
     }
   ],
   "daily": {
@@ -88,6 +88,16 @@
         "conversions": 0,
         "phone_calls": 0,
         "cpc": 0.57,
+        "cost_per_conversion": 0
+      },
+      {
+        "day": 4,
+        "spend": 22.98,
+        "impressions": 1099,
+        "clicks": 41,
+        "conversions": 0,
+        "phone_calls": 0,
+        "cpc": 0.56,
         "cost_per_conversion": 0
       }
     ],
