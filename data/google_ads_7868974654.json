@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-05T08:32:18.666Z",
+  "updated_at": "2026-12-05T09:32:18.049Z",
   "metrics": {
     "spend": 3214.34,
-    "impressions": 8516,
+    "impressions": 8515,
     "clicks": 726,
     "conversions": 44.46,
     "phone_calls": 0,
@@ -40,7 +40,7 @@
     {
       "name": "RSA | Search",
       "spend": 618.62,
-      "impressions": 1499,
+      "impressions": 1498,
       "clicks": 130,
       "conversions": 9.73,
       "phone_calls": 0,
@@ -153,7 +153,7 @@
       {
         "day": 4,
         "spend": 815.68,
-        "impressions": 1976,
+        "impressions": 1975,
         "clicks": 178,
         "conversions": 7.9,
         "phone_calls": 0,
