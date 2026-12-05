@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261203",
+    "mtd_end": "20261204",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-05T04:21:11.744Z",
+  "updated_at": "2026-12-05T05:21:11.744Z",
   "metrics": {
-    "spend": 690.12,
-    "impressions": 6670,
-    "clicks": 181,
-    "conversions": 13,
-    "phone_calls": 7,
-    "cpc": 3.81,
-    "cost_per_conversion": 53.09
+    "spend": 986.85,
+    "impressions": 10840,
+    "clicks": 267,
+    "conversions": 22,
+    "phone_calls": 9,
+    "cpc": 3.7,
+    "cost_per_conversion": 44.86
   },
   "previous_month": {
     "spend": 4935.77,
@@ -29,73 +29,73 @@
     "cost_per_conversion": 30.66
   },
   "comparison_pct": {
-    "spend": -86.02,
-    "impressions": -91.67,
-    "clicks": -88.91,
-    "conversions": -91.93,
-    "phone_calls": -72
+    "spend": -80.01,
+    "impressions": -86.45,
+    "clicks": -83.64,
+    "conversions": -86.34,
+    "phone_calls": -64
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "RB - General Dentistry",
-      "spend": 300.19,
-      "impressions": 598,
-      "clicks": 28,
-      "conversions": 3,
+      "spend": 413.6,
+      "impressions": 835,
+      "clicks": 39,
+      "conversions": 5,
       "phone_calls": 0,
-      "cpc": 10.72,
-      "cost_per_conversion": 100.06
+      "cpc": 10.61,
+      "cost_per_conversion": 82.72
     },
     {
       "name": "RB - Call Only Campaign",
-      "spend": 124.04,
-      "impressions": 46,
-      "clicks": 10,
-      "conversions": 6,
-      "phone_calls": 7,
-      "cpc": 12.4,
-      "cost_per_conversion": 20.67
+      "spend": 198.23,
+      "impressions": 63,
+      "clicks": 14,
+      "conversions": 7,
+      "phone_calls": 8,
+      "cpc": 14.16,
+      "cost_per_conversion": 28.32
     },
     {
       "name": "P.Max - General Dentistry (Update)",
-      "spend": 100.87,
-      "impressions": 3180,
-      "clicks": 81,
+      "spend": 134.69,
+      "impressions": 5289,
+      "clicks": 123,
       "conversions": 2,
       "phone_calls": 0,
-      "cpc": 1.25,
-      "cost_per_conversion": 50.43
+      "cpc": 1.1,
+      "cost_per_conversion": 67.34
     },
     {
       "name": "P.Max - Same Day Crown (Update)",
-      "spend": 69.31,
-      "impressions": 2042,
-      "clicks": 40,
-      "conversions": 0,
+      "spend": 94.17,
+      "impressions": 3144,
+      "clicks": 59,
+      "conversions": 2,
       "phone_calls": 0,
-      "cpc": 1.73,
-      "cost_per_conversion": 0
+      "cpc": 1.6,
+      "cost_per_conversion": 47.09
     },
     {
       "name": "P.Max - Invisalign (Update)",
-      "spend": 53.22,
-      "impressions": 708,
-      "clicks": 18,
-      "conversions": 2,
+      "spend": 89.93,
+      "impressions": 1390,
+      "clicks": 27,
+      "conversions": 3,
       "phone_calls": 0,
-      "cpc": 2.96,
-      "cost_per_conversion": 26.61
+      "cpc": 3.33,
+      "cost_per_conversion": 29.98
     },
     {
       "name": "RB - Dental Emergency",
-      "spend": 42.48,
-      "impressions": 96,
-      "clicks": 4,
-      "conversions": 0,
-      "phone_calls": 0,
-      "cpc": 10.62,
-      "cost_per_conversion": 0
+      "spend": 56.21,
+      "impressions": 119,
+      "clicks": 5,
+      "conversions": 3,
+      "phone_calls": 1,
+      "cpc": 11.24,
+      "cost_per_conversion": 18.74
     }
   ],
   "daily": {
@@ -129,6 +129,16 @@
         "phone_calls": 4,
         "cpc": 3.75,
         "cost_per_conversion": 44.34
+      },
+      {
+        "day": 4,
+        "spend": 296.73,
+        "impressions": 4170,
+        "clicks": 86,
+        "conversions": 9,
+        "phone_calls": 2,
+        "cpc": 3.45,
+        "cost_per_conversion": 32.97
       }
     ],
     "last_month": [
@@ -383,7 +393,7 @@
         "cost_per_conversion": 88.99
       }
     ],
-    "mtd_phone_calls": 7,
+    "mtd_phone_calls": 9,
     "prev_month_phone_calls": 25
   }
 }
