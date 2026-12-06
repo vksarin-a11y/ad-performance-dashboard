@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-06T17:32:19.035Z",
+  "updated_at": "2026-12-06T18:32:19.520Z",
   "metrics": {
     "spend": 3853.09,
     "impressions": 10969,
     "clicks": 878,
-    "conversions": 54.46,
+    "conversions": 56.46,
     "phone_calls": 0,
     "cpc": 4.39,
-    "cost_per_conversion": 70.75
+    "cost_per_conversion": 68.24
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -83.82,
     "impressions": -88.11,
     "clicks": -85.59,
-    "conversions": -89.17,
+    "conversions": -88.77,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -62,10 +62,10 @@
       "spend": 607.31,
       "impressions": 772,
       "clicks": 109,
-      "conversions": 12.71,
+      "conversions": 13.71,
       "phone_calls": 0,
       "cpc": 5.57,
-      "cost_per_conversion": 47.77
+      "cost_per_conversion": 44.28
     },
     {
       "name": "RCG | Performance Max",
@@ -92,10 +92,10 @@
       "spend": 302.97,
       "impressions": 551,
       "clicks": 98,
-      "conversions": 5,
+      "conversions": 6,
       "phone_calls": 0,
       "cpc": 3.09,
-      "cost_per_conversion": 60.59
+      "cost_per_conversion": 50.5
     },
     {
       "name": "Security | Search",
@@ -145,10 +145,10 @@
         "spend": 807.49,
         "impressions": 2166,
         "clicks": 178,
-        "conversions": 8.8,
+        "conversions": 9.8,
         "phone_calls": 0,
         "cpc": 4.54,
-        "cost_per_conversion": 91.81
+        "cost_per_conversion": 82.43
       },
       {
         "day": 4,
@@ -165,10 +165,10 @@
         "spend": 638.75,
         "impressions": 2454,
         "clicks": 152,
-        "conversions": 8,
+        "conversions": 9,
         "phone_calls": 0,
         "cpc": 4.2,
-        "cost_per_conversion": 79.84
+        "cost_per_conversion": 70.97
       }
     ],
     "last_month": [
