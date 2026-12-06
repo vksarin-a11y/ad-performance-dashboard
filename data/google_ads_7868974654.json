@@ -9,30 +9,30 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-06T16:32:18.501Z",
+  "updated_at": "2026-12-06T17:32:19.035Z",
   "metrics": {
     "spend": 3853.09,
     "impressions": 10969,
     "clicks": 878,
-    "conversions": 53.46,
+    "conversions": 54.46,
     "phone_calls": 0,
     "cpc": 4.39,
-    "cost_per_conversion": 72.07
+    "cost_per_conversion": 70.75
   },
   "previous_month": {
     "spend": 23821.19,
     "impressions": 92259,
     "clicks": 6095,
-    "conversions": 501.73,
+    "conversions": 502.73,
     "phone_calls": 0,
     "cpc": 3.91,
-    "cost_per_conversion": 47.48
+    "cost_per_conversion": 47.38
   },
   "comparison_pct": {
     "spend": -83.82,
     "impressions": -88.11,
     "clicks": -85.59,
-    "conversions": -89.34,
+    "conversions": -89.17,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -62,10 +62,10 @@
       "spend": 607.31,
       "impressions": 772,
       "clicks": 109,
-      "conversions": 11.71,
+      "conversions": 12.71,
       "phone_calls": 0,
       "cpc": 5.57,
-      "cost_per_conversion": 51.84
+      "cost_per_conversion": 47.77
     },
     {
       "name": "RCG | Performance Max",
@@ -155,10 +155,10 @@
         "spend": 815.68,
         "impressions": 1975,
         "clicks": 178,
-        "conversions": 8.9,
+        "conversions": 9.9,
         "phone_calls": 0,
         "cpc": 4.58,
-        "cost_per_conversion": 91.67
+        "cost_per_conversion": 82.41
       },
       {
         "day": 5,
@@ -327,10 +327,10 @@
         "spend": 763.43,
         "impressions": 2663,
         "clicks": 193,
-        "conversions": 20.88,
+        "conversions": 21.38,
         "phone_calls": 0,
         "cpc": 3.96,
-        "cost_per_conversion": 36.57
+        "cost_per_conversion": 35.71
       },
       {
         "day": 17,
@@ -437,10 +437,10 @@
         "spend": 696.61,
         "impressions": 2341,
         "clicks": 183,
-        "conversions": 9,
+        "conversions": 9.5,
         "phone_calls": 0,
         "cpc": 3.81,
-        "cost_per_conversion": 77.4
+        "cost_per_conversion": 73.33
       },
       {
         "day": 28,
