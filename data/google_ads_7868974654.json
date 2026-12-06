@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-06T11:32:19.095Z",
+  "updated_at": "2026-12-06T12:32:19.775Z",
   "metrics": {
     "spend": 3853.09,
-    "impressions": 10969,
+    "impressions": 10970,
     "clicks": 878,
-    "conversions": 52.46,
+    "conversions": 53.46,
     "phone_calls": 0,
     "cpc": 4.39,
-    "cost_per_conversion": 73.45
+    "cost_per_conversion": 72.07
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -83.82,
     "impressions": -88.11,
     "clicks": -85.59,
-    "conversions": -89.54,
+    "conversions": -89.34,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -72,10 +72,10 @@
       "spend": 504.77,
       "impressions": 1109,
       "clicks": 114,
-      "conversions": 4,
+      "conversions": 5,
       "phone_calls": 0,
       "cpc": 4.43,
-      "cost_per_conversion": 126.19
+      "cost_per_conversion": 100.95
     },
     {
       "name": "RSA | Performance Max",
@@ -110,7 +110,7 @@
     {
       "name": "ARCG  | Performance Max",
       "spend": 232.4,
-      "impressions": 1241,
+      "impressions": 1242,
       "clicks": 32,
       "conversions": 5.01,
       "phone_calls": 0,
@@ -163,12 +163,12 @@
       {
         "day": 5,
         "spend": 638.75,
-        "impressions": 2454,
+        "impressions": 2455,
         "clicks": 152,
-        "conversions": 7,
+        "conversions": 8,
         "phone_calls": 0,
         "cpc": 4.2,
-        "cost_per_conversion": 91.25
+        "cost_per_conversion": 79.84
       }
     ],
     "last_month": [
