@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261204",
+    "mtd_end": "20261205",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-06T04:32:42.754Z",
+  "updated_at": "2026-12-06T05:32:43.847Z",
   "metrics": {
-    "spend": 369.92,
-    "impressions": 670,
-    "clicks": 61,
-    "conversions": 23,
+    "spend": 432.09,
+    "impressions": 789,
+    "clicks": 72,
+    "conversions": 28,
     "phone_calls": 0,
-    "cpc": 6.06,
-    "cost_per_conversion": 16.08
+    "cpc": 6,
+    "cost_per_conversion": 15.43
   },
   "previous_month": {
     "spend": 2503.18,
@@ -29,38 +29,38 @@
     "cost_per_conversion": 22.55
   },
   "comparison_pct": {
-    "spend": -85.22,
-    "impressions": -85.68,
-    "clicks": -85.23,
-    "conversions": -79.28,
+    "spend": -82.74,
+    "impressions": -83.14,
+    "clicks": -82.57,
+    "conversions": -74.77,
     "phone_calls": -100
   },
   "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
   "campaigns": [
     {
       "name": "2025-RB | General Search - Location",
-      "spend": 194.38,
-      "impressions": 221,
-      "clicks": 26,
-      "conversions": 15,
+      "spend": 248.66,
+      "impressions": 287,
+      "clicks": 36,
+      "conversions": 19,
       "phone_calls": 0,
-      "cpc": 7.48,
-      "cost_per_conversion": 12.96
+      "cpc": 6.91,
+      "cost_per_conversion": 13.09
     },
     {
       "name": "2025-RB | Veneers",
-      "spend": 64.86,
-      "impressions": 144,
-      "clicks": 7,
-      "conversions": 0,
+      "spend": 72.75,
+      "impressions": 169,
+      "clicks": 8,
+      "conversions": 1,
       "phone_calls": 0,
-      "cpc": 9.27,
-      "cost_per_conversion": 0
+      "cpc": 9.09,
+      "cost_per_conversion": 72.75
     },
     {
       "name": "2025-RB | Orthodontic",
       "spend": 60.27,
-      "impressions": 170,
+      "impressions": 182,
       "clicks": 16,
       "conversions": 6,
       "phone_calls": 0,
@@ -70,7 +70,7 @@
     {
       "name": "2025-RB | Implants",
       "spend": 50.41,
-      "impressions": 135,
+      "impressions": 151,
       "clicks": 12,
       "conversions": 2,
       "phone_calls": 0,
@@ -289,6 +289,16 @@
         "phone_calls": 0,
         "cpc": 5.63,
         "cost_per_conversion": 22.51
+      },
+      {
+        "day": 5,
+        "spend": 62.18,
+        "impressions": 119,
+        "clicks": 11,
+        "conversions": 5,
+        "phone_calls": 0,
+        "cpc": 5.65,
+        "cost_per_conversion": 12.44
       }
     ],
     "last_month": [
