@@ -9,30 +9,30 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-07T10:32:19.409Z",
+  "updated_at": "2026-12-07T11:32:20.299Z",
   "metrics": {
-    "spend": 4677.37,
-    "impressions": 13748,
+    "spend": 4677.35,
+    "impressions": 13746,
     "clicks": 1051,
-    "conversions": 73.88,
+    "conversions": 74.88,
     "phone_calls": 0,
     "cpc": 4.45,
-    "cost_per_conversion": 63.31
+    "cost_per_conversion": 62.46
   },
   "previous_month": {
     "spend": 23821.19,
     "impressions": 92259,
     "clicks": 6095,
-    "conversions": 503.81,
+    "conversions": 504.81,
     "phone_calls": 0,
     "cpc": 3.91,
-    "cost_per_conversion": 47.28
+    "cost_per_conversion": 47.19
   },
   "comparison_pct": {
     "spend": -80.36,
     "impressions": -85.1,
     "clicks": -82.76,
-    "conversions": -85.34,
+    "conversions": -85.17,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -99,13 +99,13 @@
     },
     {
       "name": "ARCG  | Performance Max",
-      "spend": 304.43,
-      "impressions": 1612,
+      "spend": 304.41,
+      "impressions": 1610,
       "clicks": 38,
-      "conversions": 6.01,
+      "conversions": 7.01,
       "phone_calls": 0,
       "cpc": 8.01,
-      "cost_per_conversion": 50.65
+      "cost_per_conversion": 43.42
     },
     {
       "name": "Security | Search",
@@ -172,13 +172,13 @@
       },
       {
         "day": 6,
-        "spend": 824.28,
-        "impressions": 2779,
+        "spend": 824.26,
+        "impressions": 2777,
         "clicks": 173,
-        "conversions": 12.42,
+        "conversions": 13.42,
         "phone_calls": 0,
         "cpc": 4.76,
-        "cost_per_conversion": 66.36
+        "cost_per_conversion": 61.42
       }
     ],
     "last_month": [
@@ -387,10 +387,10 @@
         "spend": 689.25,
         "impressions": 2349,
         "clicks": 163,
-        "conversions": 12.13,
+        "conversions": 13.13,
         "phone_calls": 0,
         "cpc": 4.23,
-        "cost_per_conversion": 56.83
+        "cost_per_conversion": 52.5
       },
       {
         "day": 22,
