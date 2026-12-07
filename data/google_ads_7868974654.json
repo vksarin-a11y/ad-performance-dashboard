@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-07T00:32:18.398Z",
+  "updated_at": "2026-12-07T01:32:18.701Z",
   "metrics": {
     "spend": 3853.09,
     "impressions": 10969,
     "clicks": 878,
-    "conversions": 56.46,
+    "conversions": 57.46,
     "phone_calls": 0,
     "cpc": 4.39,
-    "cost_per_conversion": 68.24
+    "cost_per_conversion": 67.06
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -83.82,
     "impressions": -88.11,
     "clicks": -85.59,
-    "conversions": -88.77,
+    "conversions": -88.57,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -42,10 +42,10 @@
       "spend": 763.55,
       "impressions": 1778,
       "clicks": 157,
-      "conversions": 10.39,
+      "conversions": 11.39,
       "phone_calls": 0,
       "cpc": 4.86,
-      "cost_per_conversion": 73.47
+      "cost_per_conversion": 67.02
     },
     {
       "name": "Bundle | Performance Max",
@@ -155,10 +155,10 @@
         "spend": 815.68,
         "impressions": 1975,
         "clicks": 178,
-        "conversions": 9.9,
+        "conversions": 10.9,
         "phone_calls": 0,
         "cpc": 4.58,
-        "cost_per_conversion": 82.41
+        "cost_per_conversion": 74.85
       },
       {
         "day": 5,
