@@ -5,11 +5,11 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261205",
+    "mtd_end": "20261206",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-07T04:21:12.818Z",
+  "updated_at": "2026-12-07T05:21:12.527Z",
   "metrics": {
     "spend": 1076.63,
     "impressions": 12099,
