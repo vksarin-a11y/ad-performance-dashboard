@@ -9,7 +9,7 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-07T02:04:07.314Z",
+  "updated_at": "2026-12-07T03:04:06.782Z",
   "metrics": {
     "spend": 187.96,
     "impressions": 1374,
@@ -23,16 +23,16 @@
     "spend": 2288.93,
     "impressions": 12221,
     "clicks": 715,
-    "conversions": 78,
+    "conversions": 78.21,
     "phone_calls": 0,
     "cpc": 3.2,
-    "cost_per_conversion": 29.35
+    "cost_per_conversion": 29.27
   },
   "comparison_pct": {
     "spend": -91.79,
     "impressions": -88.76,
     "clicks": -85.45,
-    "conversions": -92.77,
+    "conversions": -92.79,
     "phone_calls": null
   },
   "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
@@ -377,10 +377,10 @@
         "spend": 26.81,
         "impressions": 169,
         "clicks": 22,
-        "conversions": 3,
+        "conversions": 3.21,
         "phone_calls": 0,
         "cpc": 1.22,
-        "cost_per_conversion": 8.94
+        "cost_per_conversion": 8.36
       },
       {
         "day": 27,
