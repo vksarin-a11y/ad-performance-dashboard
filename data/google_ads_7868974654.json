@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261205",
+    "mtd_end": "20261206",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-07T04:32:21.264Z",
+  "updated_at": "2026-12-07T05:32:19.153Z",
   "metrics": {
-    "spend": 3853.09,
-    "impressions": 10969,
-    "clicks": 878,
-    "conversions": 57.46,
+    "spend": 4677.37,
+    "impressions": 13748,
+    "clicks": 1051,
+    "conversions": 69.88,
     "phone_calls": 0,
-    "cpc": 4.39,
-    "cost_per_conversion": 67.06
+    "cpc": 4.45,
+    "cost_per_conversion": 66.93
   },
   "previous_month": {
     "spend": 23821.19,
@@ -29,93 +29,93 @@
     "cost_per_conversion": 47.28
   },
   "comparison_pct": {
-    "spend": -83.82,
-    "impressions": -88.11,
-    "clicks": -85.59,
-    "conversions": -88.59,
+    "spend": -80.36,
+    "impressions": -85.1,
+    "clicks": -82.76,
+    "conversions": -86.13,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "RSA | Search",
-      "spend": 763.55,
-      "impressions": 1778,
-      "clicks": 157,
-      "conversions": 11.39,
+      "spend": 910.48,
+      "impressions": 2094,
+      "clicks": 183,
+      "conversions": 15.81,
       "phone_calls": 0,
-      "cpc": 4.86,
-      "cost_per_conversion": 67.02
+      "cpc": 4.98,
+      "cost_per_conversion": 57.58
     },
     {
       "name": "Bundle | Performance Max",
-      "spend": 701.3,
-      "impressions": 2886,
-      "clicks": 176,
-      "conversions": 5,
+      "spend": 845.68,
+      "impressions": 3722,
+      "clicks": 212,
+      "conversions": 6.5,
       "phone_calls": 0,
-      "cpc": 3.98,
-      "cost_per_conversion": 140.26
+      "cpc": 3.99,
+      "cost_per_conversion": 130.11
     },
     {
       "name": "RCG | Search",
-      "spend": 607.31,
-      "impressions": 772,
-      "clicks": 109,
-      "conversions": 13.71,
+      "spend": 725.49,
+      "impressions": 862,
+      "clicks": 125,
+      "conversions": 14.71,
       "phone_calls": 0,
-      "cpc": 5.57,
-      "cost_per_conversion": 44.28
+      "cpc": 5.8,
+      "cost_per_conversion": 49.3
     },
     {
       "name": "RCG | Performance Max",
-      "spend": 504.77,
-      "impressions": 1109,
-      "clicks": 114,
-      "conversions": 5,
+      "spend": 635.69,
+      "impressions": 1374,
+      "clicks": 140,
+      "conversions": 6.5,
       "phone_calls": 0,
-      "cpc": 4.43,
-      "cost_per_conversion": 100.95
+      "cpc": 4.54,
+      "cost_per_conversion": 97.8
     },
     {
       "name": "RSA | Performance Max",
-      "spend": 488.17,
-      "impressions": 1399,
-      "clicks": 109,
-      "conversions": 11.33,
+      "spend": 590.24,
+      "impressions": 1763,
+      "clicks": 135,
+      "conversions": 13.33,
       "phone_calls": 0,
-      "cpc": 4.48,
-      "cost_per_conversion": 43.07
+      "cpc": 4.37,
+      "cost_per_conversion": 44.27
     },
     {
       "name": "Bundle | Search",
-      "spend": 302.97,
-      "impressions": 551,
-      "clicks": 98,
-      "conversions": 6,
+      "spend": 364.94,
+      "impressions": 697,
+      "clicks": 117,
+      "conversions": 7,
       "phone_calls": 0,
-      "cpc": 3.09,
-      "cost_per_conversion": 50.5
-    },
-    {
-      "name": "Security | Search",
-      "spend": 252.61,
-      "impressions": 1233,
-      "clicks": 83,
-      "conversions": 0,
-      "phone_calls": 0,
-      "cpc": 3.04,
-      "cost_per_conversion": 0
+      "cpc": 3.12,
+      "cost_per_conversion": 52.13
     },
     {
       "name": "ARCG  | Performance Max",
-      "spend": 232.4,
-      "impressions": 1241,
-      "clicks": 32,
-      "conversions": 5.01,
+      "spend": 304.43,
+      "impressions": 1612,
+      "clicks": 38,
+      "conversions": 6.01,
       "phone_calls": 0,
-      "cpc": 7.26,
-      "cost_per_conversion": 46.38
+      "cpc": 8.01,
+      "cost_per_conversion": 50.65
+    },
+    {
+      "name": "Security | Search",
+      "spend": 300.42,
+      "impressions": 1624,
+      "clicks": 101,
+      "conversions": 0,
+      "phone_calls": 0,
+      "cpc": 2.97,
+      "cost_per_conversion": 0
     }
   ],
   "daily": {
@@ -145,10 +145,10 @@
         "spend": 807.49,
         "impressions": 2166,
         "clicks": 178,
-        "conversions": 9.8,
+        "conversions": 10.8,
         "phone_calls": 0,
         "cpc": 4.54,
-        "cost_per_conversion": 82.43
+        "cost_per_conversion": 74.8
       },
       {
         "day": 4,
@@ -169,6 +169,16 @@
         "phone_calls": 0,
         "cpc": 4.2,
         "cost_per_conversion": 70.97
+      },
+      {
+        "day": 6,
+        "spend": 824.28,
+        "impressions": 2779,
+        "clicks": 173,
+        "conversions": 11.42,
+        "phone_calls": 0,
+        "cpc": 4.76,
+        "cost_per_conversion": 72.17
       }
     ],
     "last_month": [
