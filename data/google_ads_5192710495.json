@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-08T11:02:48.754Z",
+  "updated_at": "2026-12-08T12:02:47.766Z",
   "metrics": {
     "spend": 404.99,
-    "impressions": 2313,
+    "impressions": 2312,
     "clicks": 88,
     "conversions": 18,
     "phone_calls": 1,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -73.35,
-    "impressions": -74.97,
+    "impressions": -74.98,
     "clicks": -74.49,
     "conversions": -75.34,
     "phone_calls": -66.67
@@ -60,7 +60,7 @@
     {
       "name": "RB - PMax | Services",
       "spend": 53.63,
-      "impressions": 538,
+      "impressions": 537,
       "clicks": 16,
       "conversions": 1,
       "phone_calls": 0,
@@ -133,7 +133,7 @@
       {
         "day": 7,
         "spend": 70.51,
-        "impressions": 566,
+        "impressions": 565,
         "clicks": 21,
         "conversions": 5,
         "phone_calls": 1,
