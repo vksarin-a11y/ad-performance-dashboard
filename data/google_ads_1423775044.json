@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-08T06:21:14.491Z",
+  "updated_at": "2026-12-08T07:21:11.560Z",
   "metrics": {
     "spend": 1355.45,
     "impressions": 14739,
     "clicks": 372,
-    "conversions": 25,
+    "conversions": 26,
     "phone_calls": 11,
     "cpc": 3.64,
-    "cost_per_conversion": 54.22
+    "cost_per_conversion": 52.13
   },
   "previous_month": {
     "spend": 4935.77,
@@ -32,7 +32,7 @@
     "spend": -72.54,
     "impressions": -81.58,
     "clicks": -77.21,
-    "conversions": -84.47,
+    "conversions": -83.85,
     "phone_calls": -56
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -62,10 +62,10 @@
       "spend": 196.79,
       "impressions": 7501,
       "clicks": 192,
-      "conversions": 2,
+      "conversions": 2.99,
       "phone_calls": 0,
       "cpc": 1.02,
-      "cost_per_conversion": 98.39
+      "cost_per_conversion": 65.73
     },
     {
       "name": "P.Max - Invisalign (Update)",
@@ -82,10 +82,10 @@
       "spend": 101.24,
       "impressions": 3930,
       "clicks": 70,
-      "conversions": 2,
+      "conversions": 2.01,
       "phone_calls": 0,
       "cpc": 1.45,
-      "cost_per_conversion": 50.62
+      "cost_per_conversion": 50.49
     },
     {
       "name": "RB - Dental Emergency",
@@ -155,10 +155,10 @@
         "spend": 278.82,
         "impressions": 2640,
         "clicks": 75,
-        "conversions": 3,
+        "conversions": 4,
         "phone_calls": 2,
         "cpc": 3.72,
-        "cost_per_conversion": 92.94
+        "cost_per_conversion": 69.72
       }
     ],
     "last_month": [
@@ -370,7 +370,7 @@
         "conversions": 3,
         "phone_calls": 0,
         "cpc": 2.52,
-        "cost_per_conversion": 73.06
+        "cost_per_conversion": 73.05
       },
       {
         "day": 26,
