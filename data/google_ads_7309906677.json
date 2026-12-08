@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-08T15:20:46.677Z",
+  "updated_at": "2026-12-08T16:20:45.370Z",
   "metrics": {
     "spend": 3075.01,
     "impressions": 43874,
     "clicks": 1348,
-    "conversions": 78,
+    "conversions": 79,
     "phone_calls": 0,
     "cpc": 2.28,
-    "cost_per_conversion": 39.42
+    "cost_per_conversion": 38.92
   },
   "previous_month": {
     "spend": 12569.14,
@@ -32,7 +32,7 @@
     "spend": -75.54,
     "impressions": -75.86,
     "clicks": -76.18,
-    "conversions": -87.09,
+    "conversions": -86.92,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -42,10 +42,10 @@
       "spend": 1208.04,
       "impressions": 11420,
       "clicks": 449,
-      "conversions": 27,
+      "conversions": 28,
       "phone_calls": 0,
       "cpc": 2.69,
-      "cost_per_conversion": 44.74
+      "cost_per_conversion": 43.14
     },
     {
       "name": "PMax: Smart Shopping - Netherlands",
@@ -155,10 +155,10 @@
         "spend": 309.89,
         "impressions": 5627,
         "clicks": 147,
-        "conversions": 8,
+        "conversions": 9,
         "phone_calls": 0,
         "cpc": 2.11,
-        "cost_per_conversion": 38.74
+        "cost_per_conversion": 34.43
       },
       {
         "day": 5,
