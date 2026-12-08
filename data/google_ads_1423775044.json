@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-08T09:21:13.291Z",
+  "updated_at": "2026-12-08T10:21:12.703Z",
   "metrics": {
     "spend": 1355.45,
-    "impressions": 14738,
+    "impressions": 14736,
     "clicks": 372,
     "conversions": 26,
     "phone_calls": 11,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -72.54,
-    "impressions": -81.58,
+    "impressions": -81.59,
     "clicks": -77.21,
     "conversions": -83.85,
     "phone_calls": -56
@@ -80,7 +80,7 @@
     {
       "name": "P.Max - Same Day Crown (Update)",
       "spend": 101.24,
-      "impressions": 3930,
+      "impressions": 3928,
       "clicks": 70,
       "conversions": 2.01,
       "phone_calls": 0,
@@ -123,7 +123,7 @@
       {
         "day": 3,
         "spend": 266.02,
-        "impressions": 2456,
+        "impressions": 2454,
         "clicks": 71,
         "conversions": 6,
         "phone_calls": 4,
