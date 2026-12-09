@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-09T13:32:20.360Z",
+  "updated_at": "2026-12-09T14:32:21.210Z",
   "metrics": {
     "spend": 6424.11,
     "impressions": 18525,
     "clicks": 1448,
-    "conversions": 114.22,
+    "conversions": 115.22,
     "phone_calls": 0,
     "cpc": 4.44,
-    "cost_per_conversion": 56.24
+    "cost_per_conversion": 55.76
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -73.03,
     "impressions": -79.92,
     "clicks": -76.24,
-    "conversions": -77.47,
+    "conversions": -77.27,
     "phone_calls": null
   },
   "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
@@ -82,10 +82,10 @@
       "spend": 800.47,
       "impressions": 2518,
       "clicks": 189,
-      "conversions": 18.83,
+      "conversions": 19.83,
       "phone_calls": 0,
       "cpc": 4.24,
-      "cost_per_conversion": 42.5
+      "cost_per_conversion": 40.36
     },
     {
       "name": "Bundle | Search",
@@ -195,10 +195,10 @@
         "spend": 809.21,
         "impressions": 2208,
         "clicks": 194,
-        "conversions": 6.92,
+        "conversions": 7.92,
         "phone_calls": 0,
         "cpc": 4.17,
-        "cost_per_conversion": 116.93
+        "cost_per_conversion": 102.16
       }
     ],
     "last_month": [
