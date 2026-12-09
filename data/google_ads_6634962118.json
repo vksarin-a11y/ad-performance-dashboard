@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261207",
+    "mtd_end": "20261208",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-08T19:27:58.073Z",
+  "updated_at": "2026-12-09T19:27:55.977Z",
   "metrics": {
-    "spend": 371.98,
-    "impressions": 2590,
-    "clicks": 116,
-    "conversions": 10,
+    "spend": 408.7,
+    "impressions": 2891,
+    "clicks": 128,
+    "conversions": 14,
     "phone_calls": 0,
-    "cpc": 3.21,
-    "cost_per_conversion": 37.2
+    "cpc": 3.19,
+    "cost_per_conversion": 29.19
   },
   "previous_month": {
     "spend": 1210.85,
@@ -29,53 +29,63 @@
     "cost_per_conversion": 26.32
   },
   "comparison_pct": {
-    "spend": -69.28,
-    "impressions": -63.9,
-    "clicks": -62.82,
-    "conversions": -78.26,
+    "spend": -66.25,
+    "impressions": -59.71,
+    "clicks": -58.97,
+    "conversions": -69.57,
     "phone_calls": null
   },
-  "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
+  "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
   "campaigns": [
     {
       "name": "RB - Search | General Dentistry (new)",
-      "spend": 103.13,
-      "impressions": 284,
-      "clicks": 30,
-      "conversions": 1,
+      "spend": 119.66,
+      "impressions": 359,
+      "clicks": 34,
+      "conversions": 3,
       "phone_calls": 0,
-      "cpc": 3.44,
-      "cost_per_conversion": 103.13
+      "cpc": 3.52,
+      "cost_per_conversion": 39.89
     },
     {
       "name": "RB - Emergency Dentistry (new)",
-      "spend": 99.64,
-      "impressions": 239,
-      "clicks": 16,
-      "conversions": 3,
+      "spend": 110.78,
+      "impressions": 256,
+      "clicks": 17,
+      "conversions": 4,
       "phone_calls": 0,
-      "cpc": 6.23,
-      "cost_per_conversion": 33.21
+      "cpc": 6.52,
+      "cost_per_conversion": 27.7
     },
     {
       "name": "RB - Performance Max Services",
-      "spend": 86.38,
-      "impressions": 928,
+      "spend": 86.39,
+      "impressions": 951,
       "clicks": 34,
       "conversions": 3,
       "phone_calls": 0,
       "cpc": 2.54,
-      "cost_per_conversion": 28.79
+      "cost_per_conversion": 28.8
     },
     {
       "name": "RB - PMax | Family Dentistry",
-      "spend": 82.81,
-      "impressions": 1139,
-      "clicks": 36,
-      "conversions": 3,
+      "spend": 83.09,
+      "impressions": 1187,
+      "clicks": 37,
+      "conversions": 4,
       "phone_calls": 0,
-      "cpc": 2.3,
-      "cost_per_conversion": 27.6
+      "cpc": 2.25,
+      "cost_per_conversion": 20.77
+    },
+    {
+      "name": "RB - PMax l General Dentistry (new)",
+      "spend": 8.77,
+      "impressions": 138,
+      "clicks": 6,
+      "conversions": 0,
+      "phone_calls": 0,
+      "cpc": 1.46,
+      "cost_per_conversion": 0
     }
   ],
   "daily": {
@@ -135,10 +145,20 @@
         "spend": 61.25,
         "impressions": 181,
         "clicks": 18,
-        "conversions": 4,
+        "conversions": 5,
         "phone_calls": 0,
         "cpc": 3.4,
-        "cost_per_conversion": 15.31
+        "cost_per_conversion": 12.25
+      },
+      {
+        "day": 8,
+        "spend": 36.72,
+        "impressions": 301,
+        "clicks": 12,
+        "conversions": 3,
+        "phone_calls": 0,
+        "cpc": 3.06,
+        "cost_per_conversion": 12.24
       }
     ],
     "last_month": [
