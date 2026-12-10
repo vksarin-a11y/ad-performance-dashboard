@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-10T00:32:19.647Z",
+  "updated_at": "2026-12-10T01:32:20.720Z",
   "metrics": {
     "spend": 6424.11,
     "impressions": 18525,
     "clicks": 1448,
-    "conversions": 115.22,
+    "conversions": 115.23,
     "phone_calls": 0,
     "cpc": 4.44,
-    "cost_per_conversion": 55.76
+    "cost_per_conversion": 55.75
   },
   "previous_month": {
     "spend": 23821.19,
@@ -62,10 +62,10 @@
       "spend": 975.72,
       "impressions": 1240,
       "clicks": 170,
-      "conversions": 19.71,
+      "conversions": 19.72,
       "phone_calls": 0,
       "cpc": 5.74,
-      "cost_per_conversion": 49.49
+      "cost_per_conversion": 49.48
     },
     {
       "name": "RCG | Performance Max",
@@ -165,10 +165,10 @@
         "spend": 638.75,
         "impressions": 2454,
         "clicks": 152,
-        "conversions": 14.63,
+        "conversions": 14.64,
         "phone_calls": 0,
         "cpc": 4.2,
-        "cost_per_conversion": 43.65
+        "cost_per_conversion": 43.63
       },
       {
         "day": 6,
