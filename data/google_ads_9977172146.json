@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-10T12:44:25.471Z",
+  "updated_at": "2026-12-10T13:44:25.830Z",
   "metrics": {
     "spend": 1258.57,
-    "impressions": 2471,
+    "impressions": 2470,
     "clicks": 604,
     "conversions": 33,
     "phone_calls": 2,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -64.49,
-    "impressions": -66.4,
+    "impressions": -66.41,
     "clicks": -51.45,
     "conversions": -54.17,
     "phone_calls": -60
@@ -60,7 +60,7 @@
     {
       "name": "RB - Search l Dental Implants (10Aug)",
       "spend": 217.36,
-      "impressions": 277,
+      "impressions": 276,
       "clicks": 94,
       "conversions": 4,
       "phone_calls": 0,
@@ -103,7 +103,7 @@
       {
         "day": 3,
         "spend": 189.27,
-        "impressions": 393,
+        "impressions": 392,
         "clicks": 81,
         "conversions": 6,
         "phone_calls": 0,
