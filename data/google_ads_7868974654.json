@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-11T10:32:19.295Z",
+  "updated_at": "2026-12-11T11:32:18.628Z",
   "metrics": {
-    "spend": 8119.53,
-    "impressions": 23330,
+    "spend": 8119.51,
+    "impressions": 23329,
     "clicks": 1829,
     "conversions": 134.23,
     "phone_calls": 0,
@@ -23,16 +23,16 @@
     "spend": 23821.19,
     "impressions": 92259,
     "clicks": 6095,
-    "conversions": 507.89,
+    "conversions": 508.89,
     "phone_calls": 0,
     "cpc": 3.91,
-    "cost_per_conversion": 46.9
+    "cost_per_conversion": 46.81
   },
   "comparison_pct": {
     "spend": -65.91,
     "impressions": -74.71,
     "clicks": -69.99,
-    "conversions": -73.57,
+    "conversions": -73.62,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -99,8 +99,8 @@
     },
     {
       "name": "ARCG  | Performance Max",
-      "spend": 503.51,
-      "impressions": 2551,
+      "spend": 503.49,
+      "impressions": 2550,
       "clicks": 69,
       "conversions": 9.51,
       "phone_calls": 0,
@@ -212,8 +212,8 @@
       },
       {
         "day": 10,
-        "spend": 810.59,
-        "impressions": 2432,
+        "spend": 810.57,
+        "impressions": 2431,
         "clicks": 188,
         "conversions": 5,
         "phone_calls": 0,
@@ -467,10 +467,10 @@
         "spend": 936.64,
         "impressions": 2518,
         "clicks": 216,
-        "conversions": 21.37,
+        "conversions": 22.37,
         "phone_calls": 0,
         "cpc": 4.34,
-        "cost_per_conversion": 43.82
+        "cost_per_conversion": 41.86
       },
       {
         "day": 26,
