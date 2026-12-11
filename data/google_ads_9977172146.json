@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-11T09:44:28.061Z",
+  "updated_at": "2026-12-11T10:44:25.202Z",
   "metrics": {
-    "spend": 1416.78,
+    "spend": 1416.21,
     "impressions": 2746,
-    "clicks": 691,
+    "clicks": 690,
     "conversions": 36,
     "phone_calls": 2,
     "cpc": 2.05,
-    "cost_per_conversion": 39.35
+    "cost_per_conversion": 39.34
   },
   "previous_month": {
     "spend": 3544.75,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 49.23
   },
   "comparison_pct": {
-    "spend": -60.03,
+    "spend": -60.05,
     "impressions": -62.66,
-    "clicks": -44.45,
+    "clicks": -44.53,
     "conversions": -50,
     "phone_calls": -60
   },
@@ -39,13 +39,13 @@
   "campaigns": [
     {
       "name": "RB - Search l Dental Location (New)",
-      "spend": 525.82,
+      "spend": 525.25,
       "impressions": 1314,
-      "clicks": 326,
+      "clicks": 325,
       "conversions": 18,
       "phone_calls": 0,
-      "cpc": 1.61,
-      "cost_per_conversion": 29.21
+      "cpc": 1.62,
+      "cost_per_conversion": 29.18
     },
     {
       "name": "RB - Search l Dental Check Up & Clean",
@@ -122,13 +122,13 @@
       },
       {
         "day": 7,
-        "spend": 164.94,
+        "spend": 164.37,
         "impressions": 398,
-        "clicks": 111,
+        "clicks": 110,
         "conversions": 3,
         "phone_calls": 0,
         "cpc": 1.49,
-        "cost_per_conversion": 54.98
+        "cost_per_conversion": 54.79
       },
       {
         "day": 8,
