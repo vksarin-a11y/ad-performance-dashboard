@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-10T23:32:19.626Z",
+  "updated_at": "2026-12-11T00:32:19.218Z",
   "metrics": {
     "spend": 7308.94,
     "impressions": 20899,
     "clicks": 1641,
-    "conversions": 128.23,
+    "conversions": 129.23,
     "phone_calls": 0,
     "cpc": 4.45,
-    "cost_per_conversion": 57
+    "cost_per_conversion": 56.56
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -69.32,
     "impressions": -77.35,
     "clicks": -73.08,
-    "conversions": -74.7,
+    "conversions": -74.51,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -92,10 +92,10 @@
       "spend": 677.93,
       "impressions": 1112,
       "clicks": 208,
-      "conversions": 10,
+      "conversions": 11,
       "phone_calls": 0,
       "cpc": 3.26,
-      "cost_per_conversion": 67.79
+      "cost_per_conversion": 61.63
     },
     {
       "name": "Security | Search",
@@ -195,10 +195,10 @@
         "spend": 809.21,
         "impressions": 2208,
         "clicks": 194,
-        "conversions": 7.92,
+        "conversions": 8.92,
         "phone_calls": 0,
         "cpc": 4.17,
-        "cost_per_conversion": 102.16
+        "cost_per_conversion": 90.71
       },
       {
         "day": 9,
