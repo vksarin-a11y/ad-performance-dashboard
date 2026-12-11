@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261209",
+    "mtd_end": "20261210",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-11T04:21:12.170Z",
+  "updated_at": "2026-12-11T05:21:12.193Z",
   "metrics": {
-    "spend": 1957.75,
-    "impressions": 21691,
-    "clicks": 568,
-    "conversions": 40,
-    "phone_calls": 13,
-    "cpc": 3.45,
-    "cost_per_conversion": 48.94
+    "spend": 2208.14,
+    "impressions": 23355,
+    "clicks": 637,
+    "conversions": 46,
+    "phone_calls": 14,
+    "cpc": 3.47,
+    "cost_per_conversion": 48
   },
   "previous_month": {
     "spend": 4935.77,
@@ -29,73 +29,73 @@
     "cost_per_conversion": 30.66
   },
   "comparison_pct": {
-    "spend": -60.34,
-    "impressions": -72.9,
-    "clicks": -65.2,
-    "conversions": -75.16,
-    "phone_calls": -48
+    "spend": -55.26,
+    "impressions": -70.82,
+    "clicks": -60.97,
+    "conversions": -71.43,
+    "phone_calls": -44
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "RB - General Dentistry",
-      "spend": 846.23,
-      "impressions": 1218,
-      "clicks": 66,
-      "conversions": 12,
+      "spend": 948.42,
+      "impressions": 1343,
+      "clicks": 74,
+      "conversions": 15,
       "phone_calls": 0,
       "cpc": 12.82,
-      "cost_per_conversion": 70.52
+      "cost_per_conversion": 63.23
     },
     {
       "name": "RB - Call Only Campaign",
-      "spend": 336.42,
-      "impressions": 155,
-      "clicks": 24,
-      "conversions": 11,
-      "phone_calls": 12,
-      "cpc": 14.02,
-      "cost_per_conversion": 30.58
+      "spend": 411.3,
+      "impressions": 176,
+      "clicks": 30,
+      "conversions": 13,
+      "phone_calls": 13,
+      "cpc": 13.71,
+      "cost_per_conversion": 31.64
     },
     {
       "name": "P.Max - General Dentistry (Update)",
-      "spend": 269.73,
-      "impressions": 10247,
-      "clicks": 299,
+      "spend": 292.76,
+      "impressions": 11166,
+      "clicks": 341,
       "conversions": 4.99,
       "phone_calls": 0,
-      "cpc": 0.9,
-      "cost_per_conversion": 54.01
-    },
-    {
-      "name": "P.Max - Invisalign (Update)",
-      "spend": 183.62,
-      "impressions": 2097,
-      "clicks": 42,
-      "conversions": 6,
-      "phone_calls": 0,
-      "cpc": 4.37,
-      "cost_per_conversion": 30.6
+      "cpc": 0.86,
+      "cost_per_conversion": 58.62
     },
     {
       "name": "P.Max - Same Day Crown (Update)",
-      "spend": 180.82,
-      "impressions": 7614,
-      "clicks": 126,
-      "conversions": 2.01,
+      "spend": 192.69,
+      "impressions": 8029,
+      "clicks": 134,
+      "conversions": 3.01,
       "phone_calls": 0,
       "cpc": 1.44,
-      "cost_per_conversion": 90.18
+      "cost_per_conversion": 64.12
+    },
+    {
+      "name": "P.Max - Invisalign (Update)",
+      "spend": 186.79,
+      "impressions": 2173,
+      "clicks": 45,
+      "conversions": 6,
+      "phone_calls": 0,
+      "cpc": 4.15,
+      "cost_per_conversion": 31.13
     },
     {
       "name": "RB - Dental Emergency",
-      "spend": 140.92,
-      "impressions": 360,
-      "clicks": 11,
+      "spend": 176.18,
+      "impressions": 468,
+      "clicks": 13,
       "conversions": 4,
       "phone_calls": 1,
-      "cpc": 12.81,
-      "cost_per_conversion": 35.23
+      "cpc": 13.55,
+      "cost_per_conversion": 44.04
     }
   ],
   "daily": {
@@ -179,6 +179,16 @@
         "phone_calls": 1,
         "cpc": 4.19,
         "cost_per_conversion": 37.72
+      },
+      {
+        "day": 10,
+        "spend": 250.39,
+        "impressions": 1664,
+        "clicks": 69,
+        "conversions": 6,
+        "phone_calls": 1,
+        "cpc": 3.63,
+        "cost_per_conversion": 41.73
       }
     ],
     "last_month": [
@@ -433,7 +443,7 @@
         "cost_per_conversion": 88.99
       }
     ],
-    "mtd_phone_calls": 13,
+    "mtd_phone_calls": 14,
     "prev_month_phone_calls": 25
   }
 }
