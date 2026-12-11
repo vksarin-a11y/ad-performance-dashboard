@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-11T19:20:45.890Z",
+  "updated_at": "2026-12-11T20:20:44.208Z",
   "metrics": {
     "spend": 3978.31,
-    "impressions": 59588,
+    "impressions": 59587,
     "clicks": 1792,
     "conversions": 111,
     "phone_calls": 0,
@@ -70,7 +70,7 @@
     {
       "name": "Sn?re-b?nd.dk Shopping - Low2 Priority",
       "spend": 425.18,
-      "impressions": 11284,
+      "impressions": 11283,
       "clicks": 159,
       "conversions": 9,
       "phone_calls": 0,
@@ -203,7 +203,7 @@
       {
         "day": 9,
         "spend": 292.28,
-        "impressions": 5704,
+        "impressions": 5703,
         "clicks": 142,
         "conversions": 9,
         "phone_calls": 0,
