@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-12T15:32:19.027Z",
+  "updated_at": "2026-12-12T16:32:18.332Z",
   "metrics": {
     "spend": 8836.53,
     "impressions": 25907,
     "clicks": 2001,
-    "conversions": 147.31,
+    "conversions": 149.31,
     "phone_calls": 0,
     "cpc": 4.42,
-    "cost_per_conversion": 59.99
+    "cost_per_conversion": 59.18
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -62.9,
     "impressions": -71.92,
     "clicks": -67.17,
-    "conversions": -71.05,
+    "conversions": -70.66,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -62,10 +62,10 @@
       "spend": 1361.89,
       "impressions": 1903,
       "clicks": 245,
-      "conversions": 25.71,
+      "conversions": 27.71,
       "phone_calls": 0,
       "cpc": 5.56,
-      "cost_per_conversion": 52.96
+      "cost_per_conversion": 49.14
     },
     {
       "name": "RCG | Performance Max",
@@ -225,10 +225,10 @@
         "spend": 717.02,
         "impressions": 2579,
         "clicks": 172,
-        "conversions": 11.58,
+        "conversions": 13.58,
         "phone_calls": 0,
         "cpc": 4.17,
-        "cost_per_conversion": 61.91
+        "cost_per_conversion": 52.8
       }
     ],
     "last_month": [
