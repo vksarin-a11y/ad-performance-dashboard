@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261210",
+    "mtd_end": "20261211",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-12T04:57:01.998Z",
+  "updated_at": "2026-12-12T05:57:00.617Z",
   "metrics": {
-    "spend": 700.12,
-    "impressions": 1627,
-    "clicks": 86,
-    "conversions": 14,
+    "spend": 788.58,
+    "impressions": 1841,
+    "clicks": 99,
+    "conversions": 16,
     "phone_calls": 0,
-    "cpc": 8.14,
-    "cost_per_conversion": 50.01
+    "cpc": 7.97,
+    "cost_per_conversion": 49.29
   },
   "previous_month": {
     "spend": 2011.65,
@@ -29,43 +29,43 @@
     "cost_per_conversion": 30.48
   },
   "comparison_pct": {
-    "spend": -65.2,
-    "impressions": -80.04,
-    "clicks": -68.61,
-    "conversions": -78.79,
+    "spend": -60.8,
+    "impressions": -77.41,
+    "clicks": -63.87,
+    "conversions": -75.76,
     "phone_calls": -100
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "RB - Search | General Dentistry",
-      "spend": 480.5,
-      "impressions": 633,
-      "clicks": 56,
-      "conversions": 6,
+      "spend": 533.47,
+      "impressions": 687,
+      "clicks": 62,
+      "conversions": 7,
       "phone_calls": 0,
-      "cpc": 8.58,
-      "cost_per_conversion": 80.08
+      "cpc": 8.6,
+      "cost_per_conversion": 76.21
     },
     {
       "name": "RB - Search | Emergency Dentistry",
-      "spend": 143.76,
-      "impressions": 309,
-      "clicks": 12,
+      "spend": 173.68,
+      "impressions": 415,
+      "clicks": 15,
       "conversions": 0,
       "phone_calls": 0,
-      "cpc": 11.98,
+      "cpc": 11.58,
       "cost_per_conversion": 0
     },
     {
       "name": "RB - Pmax | General Dentistry",
-      "spend": 75.85,
-      "impressions": 685,
-      "clicks": 18,
-      "conversions": 8,
+      "spend": 81.43,
+      "impressions": 739,
+      "clicks": 22,
+      "conversions": 9,
       "phone_calls": 0,
-      "cpc": 4.21,
-      "cost_per_conversion": 9.48
+      "cpc": 3.7,
+      "cost_per_conversion": 9.05
     }
   ],
   "daily": {
@@ -149,6 +149,16 @@
         "phone_calls": 0,
         "cpc": 11.82,
         "cost_per_conversion": 59.1
+      },
+      {
+        "day": 11,
+        "spend": 88.46,
+        "impressions": 214,
+        "clicks": 13,
+        "conversions": 2,
+        "phone_calls": 0,
+        "cpc": 6.8,
+        "cost_per_conversion": 44.23
       }
     ],
     "last_month": [
