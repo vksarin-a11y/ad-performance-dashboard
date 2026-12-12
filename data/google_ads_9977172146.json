@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-12T21:44:24.817Z",
+  "updated_at": "2026-12-12T22:44:25.476Z",
   "metrics": {
     "spend": 1544.98,
-    "impressions": 3048,
+    "impressions": 3047,
     "clicks": 761,
     "conversions": 39,
     "phone_calls": 2,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -56.41,
-    "impressions": -58.55,
+    "impressions": -58.57,
     "clicks": -38.83,
     "conversions": -45.83,
     "phone_calls": -60
@@ -40,7 +40,7 @@
     {
       "name": "RB - Search l Dental Location (New)",
       "spend": 578.27,
-      "impressions": 1501,
+      "impressions": 1500,
       "clicks": 370,
       "conversions": 19,
       "phone_calls": 0,
@@ -123,7 +123,7 @@
       {
         "day": 7,
         "spend": 164.37,
-        "impressions": 398,
+        "impressions": 397,
         "clicks": 110,
         "conversions": 3,
         "phone_calls": 0,
