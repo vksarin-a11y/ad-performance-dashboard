@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261210",
+    "mtd_end": "20261211",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-12T04:20:22.011Z",
+  "updated_at": "2026-12-12T05:20:20.797Z",
   "metrics": {
-    "spend": 246.09,
-    "impressions": 12708,
-    "clicks": 445,
+    "spend": 286.83,
+    "impressions": 17681,
+    "clicks": 556,
     "conversions": 4,
     "phone_calls": 1,
-    "cpc": 0.55,
-    "cost_per_conversion": 61.52
+    "cpc": 0.52,
+    "cost_per_conversion": 71.71
   },
   "previous_month": {
     "spend": 609.97,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 50.83
   },
   "comparison_pct": {
-    "spend": -59.66,
-    "impressions": -76.64,
-    "clicks": -49.94,
+    "spend": -52.98,
+    "impressions": -67.5,
+    "clicks": -37.46,
     "conversions": -66.67,
     "phone_calls": 0
   },
@@ -39,23 +39,23 @@
   "campaigns": [
     {
       "name": "P.Max - Mississauga",
-      "spend": 123.88,
-      "impressions": 6376,
-      "clicks": 204,
+      "spend": 144.2,
+      "impressions": 9211,
+      "clicks": 258,
       "conversions": 3,
       "phone_calls": 1,
-      "cpc": 0.61,
-      "cost_per_conversion": 41.29
+      "cpc": 0.56,
+      "cost_per_conversion": 48.07
     },
     {
       "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
-      "spend": 122.2,
-      "impressions": 6332,
-      "clicks": 241,
+      "spend": 142.62,
+      "impressions": 8470,
+      "clicks": 298,
       "conversions": 1,
       "phone_calls": 0,
-      "cpc": 0.51,
-      "cost_per_conversion": 122.2
+      "cpc": 0.48,
+      "cost_per_conversion": 142.62
     }
   ],
   "daily": {
@@ -138,6 +138,16 @@
         "conversions": 0,
         "phone_calls": 0,
         "cpc": 0.38,
+        "cost_per_conversion": 0
+      },
+      {
+        "day": 11,
+        "spend": 40.74,
+        "impressions": 4973,
+        "clicks": 111,
+        "conversions": 0,
+        "phone_calls": 0,
+        "cpc": 0.37,
         "cost_per_conversion": 0
       }
     ],
