@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-13T00:32:18.785Z",
+  "updated_at": "2026-12-13T01:32:18.233Z",
   "metrics": {
     "spend": 8836.53,
-    "impressions": 25907,
+    "impressions": 25908,
     "clicks": 2001,
     "conversions": 149.31,
     "phone_calls": 0,
@@ -80,7 +80,7 @@
     {
       "name": "RSA | Performance Max",
       "spend": 1116.42,
-      "impressions": 3682,
+      "impressions": 3683,
       "clicks": 254,
       "conversions": 24.41,
       "phone_calls": 0,
@@ -203,7 +203,7 @@
       {
         "day": 9,
         "spend": 884.83,
-        "impressions": 2374,
+        "impressions": 2375,
         "clicks": 193,
         "conversions": 11,
         "phone_calls": 0,
