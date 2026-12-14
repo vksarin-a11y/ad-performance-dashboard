@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-14T10:20:44.110Z",
+  "updated_at": "2026-12-14T11:20:44.364Z",
   "metrics": {
-    "spend": 4994.19,
-    "impressions": 75379,
+    "spend": 4994.08,
+    "impressions": 75377,
     "clicks": 2253,
     "conversions": 160,
     "phone_calls": 0,
@@ -39,8 +39,8 @@
   "campaigns": [
     {
       "name": "PMax - Smart Shopping - Denmark",
-      "spend": 1921.91,
-      "impressions": 19236,
+      "spend": 1921.8,
+      "impressions": 19234,
       "clicks": 748,
       "conversions": 56,
       "phone_calls": 0,
@@ -232,13 +232,13 @@
       },
       {
         "day": 12,
-        "spend": 310.08,
-        "impressions": 5671,
+        "spend": 309.97,
+        "impressions": 5669,
         "clicks": 157,
         "conversions": 16,
         "phone_calls": 0,
-        "cpc": 1.98,
-        "cost_per_conversion": 19.38
+        "cpc": 1.97,
+        "cost_per_conversion": 19.37
       },
       {
         "day": 13,
