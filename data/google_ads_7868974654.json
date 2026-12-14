@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-14T00:32:19.073Z",
+  "updated_at": "2026-12-14T01:32:20.595Z",
   "metrics": {
-    "spend": 9520.15,
-    "impressions": 28483,
+    "spend": 9520.16,
+    "impressions": 28484,
     "clicks": 2153,
     "conversions": 157.86,
     "phone_calls": 0,
@@ -49,8 +49,8 @@
     },
     {
       "name": "Bundle | Performance Max",
-      "spend": 1703.32,
-      "impressions": 8557,
+      "spend": 1703.33,
+      "impressions": 8558,
       "clicks": 450,
       "conversions": 24.55,
       "phone_calls": 0,
@@ -232,8 +232,8 @@
       },
       {
         "day": 12,
-        "spend": 683.62,
-        "impressions": 2583,
+        "spend": 683.63,
+        "impressions": 2584,
         "clicks": 152,
         "conversions": 7.55,
         "phone_calls": 0,
