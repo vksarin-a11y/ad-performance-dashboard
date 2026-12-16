@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-16T15:20:45.680Z",
+  "updated_at": "2026-12-16T16:20:44.481Z",
   "metrics": {
-    "spend": 5630.87,
+    "spend": 5634,
     "impressions": 84353,
-    "clicks": 2522,
+    "clicks": 2523,
     "conversions": 198,
     "phone_calls": 0,
     "cpc": 2.23,
-    "cost_per_conversion": 28.44
+    "cost_per_conversion": 28.45
   },
   "previous_month": {
     "spend": 12569.14,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 20.71
   },
   "comparison_pct": {
-    "spend": -55.2,
+    "spend": -55.18,
     "impressions": -53.58,
-    "clicks": -55.44,
+    "clicks": -55.42,
     "conversions": -67.38,
     "phone_calls": null
   },
@@ -39,13 +39,13 @@
   "campaigns": [
     {
       "name": "PMax - Smart Shopping - Denmark",
-      "spend": 2131.95,
+      "spend": 2135.08,
       "impressions": 22263,
-      "clicks": 829,
+      "clicks": 830,
       "conversions": 71,
       "phone_calls": 0,
       "cpc": 2.57,
-      "cost_per_conversion": 30.03
+      "cost_per_conversion": 30.07
     },
     {
       "name": "PMax: Smart Shopping - Netherlands",
@@ -262,13 +262,13 @@
       },
       {
         "day": 15,
-        "spend": 287.01,
+        "spend": 290.14,
         "impressions": 4776,
-        "clicks": 129,
+        "clicks": 130,
         "conversions": 16,
         "phone_calls": 0,
-        "cpc": 2.22,
-        "cost_per_conversion": 17.94
+        "cpc": 2.23,
+        "cost_per_conversion": 18.13
       }
     ],
     "last_month": [
