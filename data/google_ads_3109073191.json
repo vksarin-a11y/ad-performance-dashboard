@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-16T10:57:00.450Z",
+  "updated_at": "2026-12-16T11:57:00.242Z",
   "metrics": {
     "spend": 960.57,
-    "impressions": 4789,
+    "impressions": 4788,
     "clicks": 186,
     "conversions": 16,
     "phone_calls": 0,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -52.25,
-    "impressions": -41.24,
+    "impressions": -41.25,
     "clicks": -32.12,
     "conversions": -76.12,
     "phone_calls": -100
@@ -60,7 +60,7 @@
     {
       "name": "RB - Pmax | General Dentistry",
       "spend": 119.03,
-      "impressions": 3350,
+      "impressions": 3349,
       "clicks": 97,
       "conversions": 9,
       "phone_calls": 0,
@@ -173,7 +173,7 @@
       {
         "day": 15,
         "spend": 92.72,
-        "impressions": 2132,
+        "impressions": 2131,
         "clicks": 64,
         "conversions": 0,
         "phone_calls": 0,
