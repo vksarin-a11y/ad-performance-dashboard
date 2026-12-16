@@ -9,11 +9,11 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-16T17:21:11.645Z",
+  "updated_at": "2026-12-16T18:21:13.155Z",
   "metrics": {
-    "spend": 3415.97,
+    "spend": 3415.69,
     "impressions": 34064,
-    "clicks": 966,
+    "clicks": 964,
     "conversions": 89,
     "phone_calls": 20,
     "cpc": 3.54,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 30.47
   },
   "comparison_pct": {
-    "spend": -30.79,
+    "spend": -30.8,
     "impressions": -57.43,
-    "clicks": -40.81,
+    "clicks": -40.93,
     "conversions": -45.06,
     "phone_calls": -20
   },
@@ -89,13 +89,13 @@
     },
     {
       "name": "P.Max - Same Day Crown (Update)",
-      "spend": 241.89,
+      "spend": 241.61,
       "impressions": 12323,
-      "clicks": 207,
+      "clicks": 205,
       "conversions": 4.01,
       "phone_calls": 0,
-      "cpc": 1.17,
-      "cost_per_conversion": 60.39
+      "cpc": 1.18,
+      "cost_per_conversion": 60.32
     }
   ],
   "daily": {
@@ -222,13 +222,13 @@
       },
       {
         "day": 15,
-        "spend": 362.51,
+        "spend": 362.23,
         "impressions": 3883,
-        "clicks": 121,
+        "clicks": 119,
         "conversions": 13,
         "phone_calls": 2,
-        "cpc": 3,
-        "cost_per_conversion": 27.9
+        "cpc": 3.04,
+        "cost_per_conversion": 27.87
       }
     ],
     "last_month": [
