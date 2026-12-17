@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-17T03:21:12.502Z",
+  "updated_at": "2026-12-17T04:21:13.213Z",
   "metrics": {
     "spend": 3415.69,
-    "impressions": 34064,
+    "impressions": 34063,
     "clicks": 964,
     "conversions": 89,
     "phone_calls": 20,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -30.8,
-    "impressions": -57.43,
+    "impressions": -57.44,
     "clicks": -40.93,
     "conversions": -45.06,
     "phone_calls": -20
@@ -70,7 +70,7 @@
     {
       "name": "P.Max - General Dentistry (Update)",
       "spend": 389.67,
-      "impressions": 15146,
+      "impressions": 15145,
       "clicks": 487,
       "conversions": 18.99,
       "phone_calls": 2,
@@ -123,7 +123,7 @@
       {
         "day": 3,
         "spend": 265.15,
-        "impressions": 2447,
+        "impressions": 2446,
         "clicks": 68,
         "conversions": 6,
         "phone_calls": 4,
