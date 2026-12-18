@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-18T21:04:08.398Z",
+  "updated_at": "2026-12-18T22:04:06.466Z",
   "metrics": {
     "spend": 714.45,
-    "impressions": 4095,
+    "impressions": 4093,
     "clicks": 300,
     "conversions": 30.71,
     "phone_calls": 0,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -68.79,
-    "impressions": -66.49,
+    "impressions": -66.51,
     "clicks": -58.04,
     "conversions": -66.47,
     "phone_calls": null
@@ -40,7 +40,7 @@
     {
       "name": "AICG | Search | Branded",
       "spend": 300.43,
-      "impressions": 494,
+      "impressions": 492,
       "clicks": 144,
       "conversions": 26.25,
       "phone_calls": 0,
@@ -233,7 +233,7 @@
       {
         "day": 17,
         "spend": 27.25,
-        "impressions": 151,
+        "impressions": 149,
         "clicks": 17,
         "conversions": 5,
         "phone_calls": 0,
