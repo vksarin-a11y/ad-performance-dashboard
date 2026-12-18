@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-17T23:57:01.221Z",
+  "updated_at": "2026-12-18T00:57:01.251Z",
   "metrics": {
     "spend": 1019.26,
-    "impressions": 5311,
+    "impressions": 5312,
     "clicks": 202,
     "conversions": 16,
     "phone_calls": 0,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -49.33,
-    "impressions": -34.83,
+    "impressions": -34.82,
     "clicks": -26.28,
     "conversions": -76.12,
     "phone_calls": -100
@@ -40,7 +40,7 @@
     {
       "name": "RB - Search | General Dentistry",
       "spend": 640.76,
-      "impressions": 1109,
+      "impressions": 1110,
       "clicks": 78,
       "conversions": 7,
       "phone_calls": 0,
@@ -163,7 +163,7 @@
       {
         "day": 14,
         "spend": 79.27,
-        "impressions": 816,
+        "impressions": 817,
         "clicks": 23,
         "conversions": 0,
         "phone_calls": 0,
