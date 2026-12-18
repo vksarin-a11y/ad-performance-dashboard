@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-18T07:21:12.601Z",
+  "updated_at": "2026-12-18T08:21:13.211Z",
   "metrics": {
-    "spend": 3921.26,
-    "impressions": 37932,
-    "clicks": 1091,
+    "spend": 3919.58,
+    "impressions": 37892,
+    "clicks": 1089,
     "conversions": 102,
     "phone_calls": 21,
-    "cpc": 3.59,
-    "cost_per_conversion": 38.44
+    "cpc": 3.6,
+    "cost_per_conversion": 38.43
   },
   "previous_month": {
     "spend": 4935.77,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 30.47
   },
   "comparison_pct": {
-    "spend": -20.55,
-    "impressions": -52.6,
-    "clicks": -33.15,
+    "spend": -20.59,
+    "impressions": -52.65,
+    "clicks": -33.27,
     "conversions": -37.04,
     "phone_calls": -16
   },
@@ -69,13 +69,13 @@
     },
     {
       "name": "P.Max - General Dentistry (Update)",
-      "spend": 443.32,
-      "impressions": 17037,
-      "clicks": 550,
+      "spend": 441.64,
+      "impressions": 16997,
+      "clicks": 548,
       "conversions": 19.99,
       "phone_calls": 2,
       "cpc": 0.81,
-      "cost_per_conversion": 22.18
+      "cost_per_conversion": 22.09
     },
     {
       "name": "P.Max - Invisalign (Update)",
@@ -112,13 +112,13 @@
       },
       {
         "day": 2,
-        "spend": 187.59,
-        "impressions": 2898,
-        "clicks": 70,
+        "spend": 186.93,
+        "impressions": 2895,
+        "clicks": 69,
         "conversions": 4,
         "phone_calls": 1,
-        "cpc": 2.68,
-        "cost_per_conversion": 46.9
+        "cpc": 2.71,
+        "cost_per_conversion": 46.73
       },
       {
         "day": 3,
@@ -132,13 +132,13 @@
       },
       {
         "day": 4,
-        "spend": 296.73,
-        "impressions": 4140,
-        "clicks": 86,
+        "spend": 295.71,
+        "impressions": 4103,
+        "clicks": 85,
         "conversions": 9,
         "phone_calls": 2,
-        "cpc": 3.45,
-        "cost_per_conversion": 32.97
+        "cpc": 3.48,
+        "cost_per_conversion": 32.86
       },
       {
         "day": 5,
