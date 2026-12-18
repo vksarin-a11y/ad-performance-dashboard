@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-18T08:21:13.211Z",
+  "updated_at": "2026-12-18T09:21:12.003Z",
   "metrics": {
     "spend": 3919.58,
     "impressions": 37892,
     "clicks": 1089,
-    "conversions": 102,
+    "conversions": 103,
     "phone_calls": 21,
     "cpc": 3.6,
-    "cost_per_conversion": 38.43
+    "cost_per_conversion": 38.05
   },
   "previous_month": {
     "spend": 4935.77,
@@ -32,7 +32,7 @@
     "spend": -20.59,
     "impressions": -52.65,
     "clicks": -33.27,
-    "conversions": -37.04,
+    "conversions": -36.42,
     "phone_calls": -16
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -42,10 +42,10 @@
       "spend": 1651.53,
       "impressions": 2176,
       "clicks": 130,
-      "conversions": 35,
+      "conversions": 36,
       "phone_calls": 0,
       "cpc": 12.7,
-      "cost_per_conversion": 47.19
+      "cost_per_conversion": 45.88
     },
     {
       "name": "RB - Call Only Campaign",
@@ -245,10 +245,10 @@
         "spend": 221.85,
         "impressions": 1705,
         "clicks": 55,
-        "conversions": 6,
+        "conversions": 7,
         "phone_calls": 1,
         "cpc": 4.03,
-        "cost_per_conversion": 36.97
+        "cost_per_conversion": 31.69
       }
     ],
     "last_month": [
