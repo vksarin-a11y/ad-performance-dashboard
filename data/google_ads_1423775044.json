@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261216",
+    "mtd_end": "20261217",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-18T04:21:12.119Z",
+  "updated_at": "2026-12-18T05:21:11.105Z",
   "metrics": {
-    "spend": 3699.41,
-    "impressions": 36227,
-    "clicks": 1036,
-    "conversions": 96,
-    "phone_calls": 20,
-    "cpc": 3.57,
-    "cost_per_conversion": 38.54
+    "spend": 3921.26,
+    "impressions": 37932,
+    "clicks": 1091,
+    "conversions": 102,
+    "phone_calls": 21,
+    "cpc": 3.59,
+    "cost_per_conversion": 38.44
   },
   "previous_month": {
     "spend": 4935.77,
@@ -29,73 +29,73 @@
     "cost_per_conversion": 30.47
   },
   "comparison_pct": {
-    "spend": -25.05,
-    "impressions": -54.73,
-    "clicks": -36.52,
-    "conversions": -40.74,
-    "phone_calls": -20
+    "spend": -20.55,
+    "impressions": -52.6,
+    "clicks": -33.15,
+    "conversions": -37.04,
+    "phone_calls": -16
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "RB - General Dentistry",
-      "spend": 1549.94,
-      "impressions": 2011,
-      "clicks": 123,
-      "conversions": 32,
+      "spend": 1651.53,
+      "impressions": 2176,
+      "clicks": 130,
+      "conversions": 35,
       "phone_calls": 0,
-      "cpc": 12.6,
-      "cost_per_conversion": 48.44
+      "cpc": 12.7,
+      "cost_per_conversion": 47.19
     },
     {
       "name": "RB - Call Only Campaign",
-      "spend": 646.49,
-      "impressions": 264,
-      "clicks": 46,
-      "conversions": 17,
-      "phone_calls": 17,
-      "cpc": 14.05,
-      "cost_per_conversion": 38.03
+      "spend": 654.54,
+      "impressions": 275,
+      "clicks": 48,
+      "conversions": 19,
+      "phone_calls": 18,
+      "cpc": 13.64,
+      "cost_per_conversion": 34.45
     },
     {
       "name": "RB - Dental Emergency",
-      "spend": 510.7,
-      "impressions": 810,
-      "clicks": 34,
+      "spend": 555.78,
+      "impressions": 845,
+      "clicks": 36,
       "conversions": 14,
       "phone_calls": 1,
-      "cpc": 15.02,
-      "cost_per_conversion": 36.48
+      "cpc": 15.44,
+      "cost_per_conversion": 39.7
     },
     {
       "name": "P.Max - General Dentistry (Update)",
-      "spend": 421.04,
-      "impressions": 16680,
-      "clicks": 530,
+      "spend": 443.32,
+      "impressions": 17037,
+      "clicks": 550,
       "conversions": 19.99,
       "phone_calls": 2,
-      "cpc": 0.79,
-      "cost_per_conversion": 21.06
+      "cpc": 0.81,
+      "cost_per_conversion": 22.18
     },
     {
       "name": "P.Max - Invisalign (Update)",
-      "spend": 327.31,
-      "impressions": 4041,
-      "clicks": 94,
+      "spend": 352.15,
+      "impressions": 4744,
+      "clicks": 104,
       "conversions": 9,
       "phone_calls": 0,
-      "cpc": 3.48,
-      "cost_per_conversion": 36.37
+      "cpc": 3.39,
+      "cost_per_conversion": 39.13
     },
     {
       "name": "P.Max - Same Day Crown (Update)",
-      "spend": 243.94,
-      "impressions": 12421,
-      "clicks": 209,
-      "conversions": 4.01,
+      "spend": 263.93,
+      "impressions": 12855,
+      "clicks": 223,
+      "conversions": 5.01,
       "phone_calls": 0,
-      "cpc": 1.17,
-      "cost_per_conversion": 60.91
+      "cpc": 1.18,
+      "cost_per_conversion": 52.73
     }
   ],
   "daily": {
@@ -239,6 +239,16 @@
         "phone_calls": 0,
         "cpc": 3.94,
         "cost_per_conversion": 40.54
+      },
+      {
+        "day": 17,
+        "spend": 221.85,
+        "impressions": 1705,
+        "clicks": 55,
+        "conversions": 6,
+        "phone_calls": 1,
+        "cpc": 4.03,
+        "cost_per_conversion": 36.97
       }
     ],
     "last_month": [
@@ -493,7 +503,7 @@
         "cost_per_conversion": 88.99
       }
     ],
-    "mtd_phone_calls": 20,
+    "mtd_phone_calls": 21,
     "prev_month_phone_calls": 25
   }
 }
