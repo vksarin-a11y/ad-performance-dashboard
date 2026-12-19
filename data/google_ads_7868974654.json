@@ -9,7 +9,7 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-19T20:32:20.366Z",
+  "updated_at": "2026-12-19T21:32:18.865Z",
   "metrics": {
     "spend": 14499.65,
     "impressions": 43384,
@@ -23,19 +23,19 @@
     "spend": 23821.19,
     "impressions": 92259,
     "clicks": 6095,
-    "conversions": 523.34,
+    "conversions": 525.34,
     "phone_calls": 0,
     "cpc": 3.91,
-    "cost_per_conversion": 45.52
+    "cost_per_conversion": 45.34
   },
   "comparison_pct": {
     "spend": -39.13,
     "impressions": -52.98,
     "clicks": -45.73,
-    "conversions": -49.21,
+    "conversions": -49.4,
     "phone_calls": null
   },
-  "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
+  "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "RSA | Search",
@@ -547,10 +547,10 @@
         "spend": 936.64,
         "impressions": 2518,
         "clicks": 216,
-        "conversions": 23.37,
+        "conversions": 24.37,
         "phone_calls": 0,
         "cpc": 4.34,
-        "cost_per_conversion": 40.07
+        "cost_per_conversion": 38.43
       },
       {
         "day": 26,
@@ -577,10 +577,10 @@
         "spend": 588.72,
         "impressions": 2158,
         "clicks": 154,
-        "conversions": 18.35,
+        "conversions": 19.35,
         "phone_calls": 0,
         "cpc": 3.82,
-        "cost_per_conversion": 32.08
+        "cost_per_conversion": 30.43
       },
       {
         "day": 29,
