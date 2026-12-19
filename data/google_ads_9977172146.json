@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-19T15:44:25.173Z",
+  "updated_at": "2026-12-19T16:44:24.741Z",
   "metrics": {
     "spend": 2428.59,
-    "impressions": 4854,
+    "impressions": 4851,
     "clicks": 1100,
     "conversions": 57,
     "phone_calls": 2,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -31.49,
-    "impressions": -34,
+    "impressions": -34.04,
     "clicks": -11.58,
     "conversions": -20.83,
     "phone_calls": -60
@@ -50,7 +50,7 @@
     {
       "name": "RB - Search l Dental Check Up & Clean",
       "spend": 847.49,
-      "impressions": 1580,
+      "impressions": 1577,
       "clicks": 246,
       "conversions": 17,
       "phone_calls": 0,
@@ -193,7 +193,7 @@
       {
         "day": 16,
         "spend": 176.09,
-        "impressions": 280,
+        "impressions": 277,
         "clicks": 50,
         "conversions": 5,
         "phone_calls": 0,
