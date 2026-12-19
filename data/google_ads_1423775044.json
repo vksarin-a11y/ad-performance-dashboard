@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-19T15:21:12.818Z",
+  "updated_at": "2026-12-19T16:21:12.920Z",
   "metrics": {
-    "spend": 4134.03,
+    "spend": 4132.31,
     "impressions": 40320,
-    "clicks": 1172,
+    "clicks": 1171,
     "conversions": 107,
     "phone_calls": 23,
     "cpc": 3.53,
-    "cost_per_conversion": 38.64
+    "cost_per_conversion": 38.62
   },
   "previous_month": {
     "spend": 4935.77,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 30.47
   },
   "comparison_pct": {
-    "spend": -16.24,
+    "spend": -16.28,
     "impressions": -49.62,
-    "clicks": -28.19,
+    "clicks": -28.25,
     "conversions": -33.95,
     "phone_calls": -8
   },
@@ -69,13 +69,13 @@
     },
     {
       "name": "P.Max - General Dentistry (Update)",
-      "spend": 462.85,
+      "spend": 461.13,
       "impressions": 18263,
-      "clicks": 594,
+      "clicks": 593,
       "conversions": 19.99,
       "phone_calls": 2,
       "cpc": 0.78,
-      "cost_per_conversion": 23.16
+      "cost_per_conversion": 23.07
     },
     {
       "name": "P.Max - Invisalign (Update)",
@@ -252,13 +252,13 @@
       },
       {
         "day": 18,
-        "spend": 215.15,
+        "spend": 213.43,
         "impressions": 2428,
-        "clicks": 85,
+        "clicks": 84,
         "conversions": 4,
         "phone_calls": 2,
-        "cpc": 2.53,
-        "cost_per_conversion": 53.79
+        "cpc": 2.54,
+        "cost_per_conversion": 53.36
       }
     ],
     "last_month": [
