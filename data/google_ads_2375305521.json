@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-19T13:20:20.832Z",
+  "updated_at": "2026-12-19T14:20:21.192Z",
   "metrics": {
     "spend": 436.43,
-    "impressions": 45945,
+    "impressions": 45944,
     "clicks": 1072,
     "conversions": 4,
     "phone_calls": 1,
@@ -50,7 +50,7 @@
     {
       "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
       "spend": 214.81,
-      "impressions": 16490,
+      "impressions": 16489,
       "clicks": 502,
       "conversions": 1,
       "phone_calls": 0,
@@ -173,7 +173,7 @@
       {
         "day": 16,
         "spend": 39.64,
-        "impressions": 8874,
+        "impressions": 8873,
         "clicks": 165,
         "conversions": 0,
         "phone_calls": 0,
