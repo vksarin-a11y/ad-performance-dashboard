@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-19T19:44:24.261Z",
+  "updated_at": "2026-12-19T20:44:26.115Z",
   "metrics": {
     "spend": 2428.59,
-    "impressions": 4850,
+    "impressions": 4849,
     "clicks": 1100,
     "conversions": 57,
     "phone_calls": 2,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -31.49,
-    "impressions": -34.05,
+    "impressions": -34.06,
     "clicks": -11.58,
     "conversions": -20.83,
     "phone_calls": -60
@@ -70,7 +70,7 @@
     {
       "name": "RB -  Search l Dental Crowns",
       "spend": 264.2,
-      "impressions": 643,
+      "impressions": 642,
       "clicks": 190,
       "conversions": 7,
       "phone_calls": 2,
@@ -193,7 +193,7 @@
       {
         "day": 16,
         "spend": 176.09,
-        "impressions": 276,
+        "impressions": 275,
         "clicks": 50,
         "conversions": 5,
         "phone_calls": 0,
