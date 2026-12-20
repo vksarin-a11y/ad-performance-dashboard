@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-20T11:20:19.984Z",
+  "updated_at": "2026-12-20T12:20:20.794Z",
   "metrics": {
     "spend": 436.43,
-    "impressions": 45940,
+    "impressions": 45937,
     "clicks": 1072,
     "conversions": 4,
     "phone_calls": 1,
@@ -40,7 +40,7 @@
     {
       "name": "P.Max - Mississauga",
       "spend": 221.61,
-      "impressions": 29453,
+      "impressions": 29451,
       "clicks": 570,
       "conversions": 3,
       "phone_calls": 1,
@@ -50,7 +50,7 @@
     {
       "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
       "spend": 214.81,
-      "impressions": 16487,
+      "impressions": 16486,
       "clicks": 502,
       "conversions": 1,
       "phone_calls": 0,
@@ -193,7 +193,7 @@
       {
         "day": 18,
         "spend": 13.01,
-        "impressions": 3391,
+        "impressions": 3388,
         "clicks": 33,
         "conversions": 0,
         "phone_calls": 0,
