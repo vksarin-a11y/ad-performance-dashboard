@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261218",
+    "mtd_end": "20261219",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-19T19:27:55.937Z",
+  "updated_at": "2026-12-20T19:27:55.310Z",
   "metrics": {
-    "spend": 843.32,
-    "impressions": 5235,
-    "clicks": 257,
+    "spend": 851.44,
+    "impressions": 5535,
+    "clicks": 260,
     "conversions": 33,
     "phone_calls": 0,
-    "cpc": 3.28,
-    "cost_per_conversion": 25.56
+    "cpc": 3.27,
+    "cost_per_conversion": 25.8
   },
   "previous_month": {
     "spend": 1210.85,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 26.32
   },
   "comparison_pct": {
-    "spend": -30.35,
-    "impressions": -27.04,
-    "clicks": -17.63,
+    "spend": -29.68,
+    "impressions": -22.86,
+    "clicks": -16.67,
     "conversions": -28.26,
     "phone_calls": null
   },
@@ -39,18 +39,18 @@
   "campaigns": [
     {
       "name": "RB - Search | General Dentistry (new)",
-      "spend": 213.79,
-      "impressions": 611,
-      "clicks": 66,
+      "spend": 218.31,
+      "impressions": 627,
+      "clicks": 68,
       "conversions": 9,
       "phone_calls": 0,
-      "cpc": 3.24,
-      "cost_per_conversion": 23.75
+      "cpc": 3.21,
+      "cost_per_conversion": 24.26
     },
     {
       "name": "RB - Emergency Dentistry (new)",
       "spend": 195.1,
-      "impressions": 467,
+      "impressions": 470,
       "clicks": 30,
       "conversions": 4,
       "phone_calls": 0,
@@ -59,13 +59,13 @@
     },
     {
       "name": "RB - PMax | Family Dentistry",
-      "spend": 182.91,
-      "impressions": 1638,
+      "spend": 183.15,
+      "impressions": 1654,
       "clicks": 62,
       "conversions": 7,
       "phone_calls": 0,
       "cpc": 2.95,
-      "cost_per_conversion": 26.13
+      "cost_per_conversion": 26.16
     },
     {
       "name": "RB - Performance Max Services",
@@ -79,13 +79,13 @@
     },
     {
       "name": "RB - PMax l General Dentistry (new)",
-      "spend": 113.84,
-      "impressions": 890,
-      "clicks": 45,
+      "spend": 117.19,
+      "impressions": 1155,
+      "clicks": 46,
       "conversions": 6,
       "phone_calls": 0,
-      "cpc": 2.53,
-      "cost_per_conversion": 18.97
+      "cpc": 2.55,
+      "cost_per_conversion": 19.53
     }
   ],
   "daily": {
@@ -248,6 +248,16 @@
         "conversions": 0,
         "phone_calls": 0,
         "cpc": 0.99,
+        "cost_per_conversion": 0
+      },
+      {
+        "day": 19,
+        "spend": 8.12,
+        "impressions": 300,
+        "clicks": 3,
+        "conversions": 0,
+        "phone_calls": 0,
+        "cpc": 2.71,
         "cost_per_conversion": 0
       }
     ],
