@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-20T10:20:44.812Z",
+  "updated_at": "2026-12-20T11:20:44.629Z",
   "metrics": {
     "spend": 6806.25,
-    "impressions": 103763,
+    "impressions": 103762,
     "clicks": 2991,
     "conversions": 240,
     "phone_calls": 0,
@@ -80,7 +80,7 @@
     {
       "name": "PMax: Smart Shopping - Sweden",
       "spend": 587.34,
-      "impressions": 9102,
+      "impressions": 9101,
       "clicks": 300,
       "conversions": 26,
       "phone_calls": 0,
@@ -303,7 +303,7 @@
       {
         "day": 19,
         "spend": 307.43,
-        "impressions": 4862,
+        "impressions": 4861,
         "clicks": 115,
         "conversions": 12,
         "phone_calls": 0,
