@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-20T11:20:44.629Z",
+  "updated_at": "2026-12-20T12:20:45.324Z",
   "metrics": {
     "spend": 6806.25,
-    "impressions": 103762,
+    "impressions": 103760,
     "clicks": 2991,
     "conversions": 240,
     "phone_calls": 0,
@@ -23,16 +23,16 @@
     "spend": 12569.14,
     "impressions": 181713,
     "clicks": 5660,
-    "conversions": 607,
+    "conversions": 608,
     "phone_calls": 0,
     "cpc": 2.22,
-    "cost_per_conversion": 20.71
+    "cost_per_conversion": 20.67
   },
   "comparison_pct": {
     "spend": -45.85,
     "impressions": -42.9,
     "clicks": -47.16,
-    "conversions": -60.46,
+    "conversions": -60.53,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -60,7 +60,7 @@
     {
       "name": "PMax - Smart Shopping - Germany",
       "spend": 957.67,
-      "impressions": 16645,
+      "impressions": 16643,
       "clicks": 408,
       "conversions": 24,
       "phone_calls": 0,
@@ -283,7 +283,7 @@
       {
         "day": 17,
         "spend": 338.42,
-        "impressions": 5190,
+        "impressions": 5188,
         "clicks": 128,
         "conversions": 9,
         "phone_calls": 0,
@@ -567,10 +567,10 @@
         "spend": 408.92,
         "impressions": 6160,
         "clicks": 183,
-        "conversions": 18,
+        "conversions": 19,
         "phone_calls": 0,
         "cpc": 2.23,
-        "cost_per_conversion": 22.72
+        "cost_per_conversion": 21.52
       },
       {
         "day": 27,
