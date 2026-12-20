@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-20T12:20:20.794Z",
+  "updated_at": "2026-12-20T13:20:20.297Z",
   "metrics": {
     "spend": 436.43,
-    "impressions": 45937,
+    "impressions": 45936,
     "clicks": 1072,
     "conversions": 4,
     "phone_calls": 1,
@@ -40,7 +40,7 @@
     {
       "name": "P.Max - Mississauga",
       "spend": 221.61,
-      "impressions": 29451,
+      "impressions": 29450,
       "clicks": 570,
       "conversions": 3,
       "phone_calls": 1,
@@ -193,7 +193,7 @@
       {
         "day": 18,
         "spend": 13.01,
-        "impressions": 3388,
+        "impressions": 3387,
         "clicks": 33,
         "conversions": 0,
         "phone_calls": 0,
