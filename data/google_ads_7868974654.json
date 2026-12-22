@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-22T17:32:18.910Z",
+  "updated_at": "2026-12-22T18:32:18.958Z",
   "metrics": {
     "spend": 16989.57,
     "impressions": 49633,
     "clicks": 3806,
-    "conversions": 300.72,
+    "conversions": 301.72,
     "phone_calls": 0,
     "cpc": 4.46,
-    "cost_per_conversion": 56.5
+    "cost_per_conversion": 56.31
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -28.68,
     "impressions": -46.2,
     "clicks": -37.56,
-    "conversions": -43.09,
+    "conversions": -42.9,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -52,10 +52,10 @@
       "spend": 2939.78,
       "impressions": 15526,
       "clicks": 782,
-      "conversions": 38.79,
+      "conversions": 39.79,
       "phone_calls": 0,
       "cpc": 3.76,
-      "cost_per_conversion": 75.79
+      "cost_per_conversion": 73.89
     },
     {
       "name": "RCG | Search",
@@ -305,10 +305,10 @@
         "spend": 758.19,
         "impressions": 2224,
         "clicks": 160,
-        "conversions": 7.97,
+        "conversions": 8.97,
         "phone_calls": 0,
         "cpc": 4.74,
-        "cost_per_conversion": 95.19
+        "cost_per_conversion": 84.57
       },
       {
         "day": 20,
