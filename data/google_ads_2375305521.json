@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261221",
+    "mtd_end": "20261222",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-23T04:20:20.776Z",
+  "updated_at": "2026-12-23T05:20:20.847Z",
   "metrics": {
-    "spend": 472.78,
-    "impressions": 48552,
-    "clicks": 1130,
+    "spend": 490.45,
+    "impressions": 49190,
+    "clicks": 1149,
     "conversions": 5,
     "phone_calls": 1,
-    "cpc": 0.42,
-    "cost_per_conversion": 94.56
+    "cpc": 0.43,
+    "cost_per_conversion": 98.09
   },
   "previous_month": {
     "spend": 609.97,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 50.83
   },
   "comparison_pct": {
-    "spend": -22.49,
-    "impressions": -10.76,
-    "clicks": 27.11,
+    "spend": -19.59,
+    "impressions": -9.59,
+    "clicks": 29.25,
     "conversions": -58.33,
     "phone_calls": 0
   },
@@ -39,23 +39,23 @@
   "campaigns": [
     {
       "name": "P.Max - Mississauga",
-      "spend": 239.24,
-      "impressions": 31505,
-      "clicks": 614,
+      "spend": 248.94,
+      "impressions": 31776,
+      "clicks": 621,
       "conversions": 4,
       "phone_calls": 1,
-      "cpc": 0.39,
-      "cost_per_conversion": 59.81
+      "cpc": 0.4,
+      "cost_per_conversion": 62.23
     },
     {
       "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
-      "spend": 233.53,
-      "impressions": 17047,
-      "clicks": 516,
+      "spend": 241.51,
+      "impressions": 17414,
+      "clicks": 528,
       "conversions": 1,
       "phone_calls": 0,
-      "cpc": 0.45,
-      "cost_per_conversion": 233.53
+      "cpc": 0.46,
+      "cost_per_conversion": 241.51
     }
   ],
   "daily": {
@@ -209,6 +209,16 @@
         "phone_calls": 0,
         "cpc": 0.63,
         "cost_per_conversion": 36.35
+      },
+      {
+        "day": 22,
+        "spend": 17.67,
+        "impressions": 638,
+        "clicks": 19,
+        "conversions": 0,
+        "phone_calls": 0,
+        "cpc": 0.93,
+        "cost_per_conversion": 0
       }
     ],
     "last_month": [
