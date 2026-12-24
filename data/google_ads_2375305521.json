@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261222",
+    "mtd_end": "20261223",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-24T04:20:21.251Z",
+  "updated_at": "2026-12-24T05:20:29.841Z",
   "metrics": {
-    "spend": 490.2,
-    "impressions": 49187,
-    "clicks": 1148,
+    "spend": 510.57,
+    "impressions": 53637,
+    "clicks": 1205,
     "conversions": 5,
     "phone_calls": 1,
-    "cpc": 0.43,
-    "cost_per_conversion": 98.04
+    "cpc": 0.42,
+    "cost_per_conversion": 102.11
   },
   "previous_month": {
     "spend": 609.97,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 50.83
   },
   "comparison_pct": {
-    "spend": -19.64,
-    "impressions": -9.6,
-    "clicks": 29.13,
+    "spend": -16.3,
+    "impressions": -1.42,
+    "clicks": 35.55,
     "conversions": -58.33,
     "phone_calls": 0
   },
@@ -39,23 +39,23 @@
   "campaigns": [
     {
       "name": "P.Max - Mississauga",
-      "spend": 248.68,
-      "impressions": 31775,
-      "clicks": 620,
+      "spend": 268.4,
+      "impressions": 36102,
+      "clicks": 674,
       "conversions": 4,
       "phone_calls": 1,
       "cpc": 0.4,
-      "cost_per_conversion": 62.17
+      "cost_per_conversion": 67.1
     },
     {
       "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
-      "spend": 241.51,
-      "impressions": 17412,
-      "clicks": 528,
+      "spend": 242.17,
+      "impressions": 17535,
+      "clicks": 531,
       "conversions": 1,
       "phone_calls": 0,
       "cpc": 0.46,
-      "cost_per_conversion": 241.51
+      "cost_per_conversion": 242.17
     }
   ],
   "daily": {
@@ -218,6 +218,16 @@
         "conversions": 0,
         "phone_calls": 0,
         "cpc": 0.93,
+        "cost_per_conversion": 0
+      },
+      {
+        "day": 23,
+        "spend": 20.37,
+        "impressions": 4450,
+        "clicks": 57,
+        "conversions": 0,
+        "phone_calls": 0,
+        "cpc": 0.36,
         "cost_per_conversion": 0
       }
     ],
