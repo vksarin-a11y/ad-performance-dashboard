@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261222",
+    "mtd_end": "20261223",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-24T04:21:11.520Z",
+  "updated_at": "2026-12-24T05:21:13.790Z",
   "metrics": {
-    "spend": 5070.07,
-    "impressions": 52403,
-    "clicks": 1504,
-    "conversions": 137,
+    "spend": 5243.22,
+    "impressions": 54906,
+    "clicks": 1570,
+    "conversions": 141,
     "phone_calls": 26,
-    "cpc": 3.37,
-    "cost_per_conversion": 37.01
+    "cpc": 3.34,
+    "cost_per_conversion": 37.19
   },
   "previous_month": {
     "spend": 4935.77,
@@ -29,73 +29,73 @@
     "cost_per_conversion": 30.47
   },
   "comparison_pct": {
-    "spend": 2.72,
-    "impressions": -34.52,
-    "clicks": -7.84,
-    "conversions": -15.43,
+    "spend": 6.23,
+    "impressions": -31.39,
+    "clicks": -3.8,
+    "conversions": -12.96,
     "phone_calls": 4
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "RB - General Dentistry",
-      "spend": 2159.63,
-      "impressions": 2619,
-      "clicks": 170,
+      "spend": 2207.64,
+      "impressions": 2680,
+      "clicks": 173,
       "conversions": 44,
       "phone_calls": 0,
-      "cpc": 12.7,
-      "cost_per_conversion": 49.08
+      "cpc": 12.76,
+      "cost_per_conversion": 50.17
     },
     {
       "name": "RB - Call Only Campaign",
-      "spend": 895.74,
-      "impressions": 343,
-      "clicks": 67,
-      "conversions": 23,
+      "spend": 922.77,
+      "impressions": 359,
+      "clicks": 70,
+      "conversions": 24,
       "phone_calls": 23,
-      "cpc": 13.37,
-      "cost_per_conversion": 38.95
+      "cpc": 13.18,
+      "cost_per_conversion": 38.45
     },
     {
       "name": "RB - Dental Emergency",
-      "spend": 736.44,
-      "impressions": 1168,
-      "clicks": 47,
-      "conversions": 21,
+      "spend": 795.31,
+      "impressions": 1218,
+      "clicks": 49,
+      "conversions": 22,
       "phone_calls": 1,
-      "cpc": 15.67,
-      "cost_per_conversion": 35.07
+      "cpc": 16.23,
+      "cost_per_conversion": 36.15
     },
     {
       "name": "P.Max - General Dentistry (Update)",
-      "spend": 542.5,
-      "impressions": 23975,
-      "clicks": 776,
-      "conversions": 25.99,
+      "spend": 563.3,
+      "impressions": 25253,
+      "clicks": 813,
+      "conversions": 27.99,
       "phone_calls": 2,
-      "cpc": 0.7,
-      "cost_per_conversion": 20.87
+      "cpc": 0.69,
+      "cost_per_conversion": 20.13
     },
     {
       "name": "P.Max - Invisalign (Update)",
-      "spend": 420.59,
-      "impressions": 6345,
-      "clicks": 150,
+      "spend": 433.92,
+      "impressions": 6876,
+      "clicks": 161,
       "conversions": 12,
       "phone_calls": 0,
-      "cpc": 2.8,
-      "cost_per_conversion": 35.05
+      "cpc": 2.7,
+      "cost_per_conversion": 36.16
     },
     {
       "name": "P.Max - Same Day Crown (Update)",
-      "spend": 315.16,
-      "impressions": 17953,
-      "clicks": 294,
+      "spend": 320.26,
+      "impressions": 18520,
+      "clicks": 304,
       "conversions": 11,
       "phone_calls": 0,
-      "cpc": 1.07,
-      "cost_per_conversion": 28.64
+      "cpc": 1.05,
+      "cost_per_conversion": 29.1
     }
   ],
   "daily": {
@@ -289,6 +289,16 @@
         "phone_calls": 0,
         "cpc": 2.94,
         "cost_per_conversion": 35
+      },
+      {
+        "day": 23,
+        "spend": 173.15,
+        "impressions": 2503,
+        "clicks": 66,
+        "conversions": 4,
+        "phone_calls": 0,
+        "cpc": 2.62,
+        "cost_per_conversion": 43.29
       }
     ],
     "last_month": [
