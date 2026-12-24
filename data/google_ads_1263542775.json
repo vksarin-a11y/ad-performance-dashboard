@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261222",
+    "mtd_end": "20261223",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-24T04:32:43.060Z",
+  "updated_at": "2026-12-24T05:32:44.283Z",
   "metrics": {
-    "spend": 1868.66,
-    "impressions": 3278,
-    "clicks": 326,
-    "conversions": 115,
+    "spend": 2008.82,
+    "impressions": 3415,
+    "clicks": 346,
+    "conversions": 122,
     "phone_calls": 3,
-    "cpc": 5.73,
-    "cost_per_conversion": 16.25
+    "cpc": 5.81,
+    "cost_per_conversion": 16.47
   },
   "previous_month": {
     "spend": 2503.18,
@@ -29,53 +29,53 @@
     "cost_per_conversion": 21.77
   },
   "comparison_pct": {
-    "spend": -25.35,
-    "impressions": -29.96,
-    "clicks": -21.07,
-    "conversions": 0,
+    "spend": -19.75,
+    "impressions": -27.03,
+    "clicks": -16.22,
+    "conversions": 6.09,
     "phone_calls": 0
   },
   "recommendation": "Performance is roughly in line with last month.",
   "campaigns": [
     {
       "name": "2025-RB | General Search - Location",
-      "spend": 1121.98,
-      "impressions": 1286,
-      "clicks": 143,
-      "conversions": 65,
+      "spend": 1204.14,
+      "impressions": 1350,
+      "clicks": 150,
+      "conversions": 68,
       "phone_calls": 3,
-      "cpc": 7.85,
-      "cost_per_conversion": 17.26
+      "cpc": 8.03,
+      "cost_per_conversion": 17.71
     },
     {
       "name": "2025-RB | Orthodontic",
-      "spend": 272.28,
-      "impressions": 884,
-      "clicks": 67,
-      "conversions": 18,
+      "spend": 302.21,
+      "impressions": 915,
+      "clicks": 74,
+      "conversions": 19,
       "phone_calls": 0,
-      "cpc": 4.06,
-      "cost_per_conversion": 15.13
+      "cpc": 4.08,
+      "cost_per_conversion": 15.91
     },
     {
       "name": "2025-RB | Implants",
-      "spend": 248.24,
-      "impressions": 652,
-      "clicks": 67,
-      "conversions": 13,
+      "spend": 268.19,
+      "impressions": 679,
+      "clicks": 70,
+      "conversions": 15,
       "phone_calls": 0,
-      "cpc": 3.71,
-      "cost_per_conversion": 19.1
+      "cpc": 3.83,
+      "cost_per_conversion": 17.88
     },
     {
       "name": "2025-RB | Veneers",
-      "spend": 226.17,
-      "impressions": 456,
-      "clicks": 49,
-      "conversions": 19,
+      "spend": 234.28,
+      "impressions": 471,
+      "clicks": 52,
+      "conversions": 20,
       "phone_calls": 0,
-      "cpc": 4.62,
-      "cost_per_conversion": 11.9
+      "cpc": 4.51,
+      "cost_per_conversion": 11.71
     },
     {
       "name": "Dentist Newcastle",
@@ -439,6 +439,16 @@
         "phone_calls": 1,
         "cpc": 7.58,
         "cost_per_conversion": 17.06
+      },
+      {
+        "day": 23,
+        "spend": 140.15,
+        "impressions": 137,
+        "clicks": 20,
+        "conversions": 7,
+        "phone_calls": 0,
+        "cpc": 7.01,
+        "cost_per_conversion": 20.02
       }
     ],
     "last_month": [
