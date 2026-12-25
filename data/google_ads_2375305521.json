@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-25T07:20:20.042Z",
+  "updated_at": "2026-12-25T08:20:20.763Z",
   "metrics": {
-    "spend": 532.84,
+    "spend": 531.22,
     "impressions": 58509,
-    "clicks": 1266,
+    "clicks": 1265,
     "conversions": 6,
     "phone_calls": 1,
     "cpc": 0.42,
-    "cost_per_conversion": 88.81
+    "cost_per_conversion": 88.54
   },
   "previous_month": {
     "spend": 609.97,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 50.83
   },
   "comparison_pct": {
-    "spend": -12.64,
+    "spend": -12.91,
     "impressions": 7.54,
-    "clicks": 42.41,
+    "clicks": 42.29,
     "conversions": -50,
     "phone_calls": 0
   },
@@ -39,13 +39,13 @@
   "campaigns": [
     {
       "name": "P.Max - Mississauga",
-      "spend": 280.25,
+      "spend": 278.64,
       "impressions": 40241,
-      "clicks": 715,
+      "clicks": 714,
       "conversions": 5,
       "phone_calls": 1,
       "cpc": 0.39,
-      "cost_per_conversion": 56.05
+      "cost_per_conversion": 55.73
     },
     {
       "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
@@ -222,12 +222,12 @@
       },
       {
         "day": 23,
-        "spend": 18.3,
+        "spend": 16.68,
         "impressions": 4450,
-        "clicks": 56,
+        "clicks": 55,
         "conversions": 0,
         "phone_calls": 0,
-        "cpc": 0.33,
+        "cpc": 0.3,
         "cost_per_conversion": 0
       },
       {
