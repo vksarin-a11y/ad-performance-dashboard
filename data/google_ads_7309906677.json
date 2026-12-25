@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261223",
+    "mtd_end": "20261224",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-25T04:20:44.012Z",
+  "updated_at": "2026-12-25T05:20:44.231Z",
   "metrics": {
-    "spend": 7895.71,
-    "impressions": 122655,
-    "clicks": 3457,
-    "conversions": 275,
+    "spend": 8049.14,
+    "impressions": 125106,
+    "clicks": 3509,
+    "conversions": 278,
     "phone_calls": 0,
-    "cpc": 2.28,
-    "cost_per_conversion": 28.71
+    "cpc": 2.29,
+    "cost_per_conversion": 28.95
   },
   "previous_month": {
     "spend": 12569.14,
@@ -29,93 +29,93 @@
     "cost_per_conversion": 20.67
   },
   "comparison_pct": {
-    "spend": -37.18,
-    "impressions": -32.5,
-    "clicks": -38.92,
-    "conversions": -54.77,
+    "spend": -35.96,
+    "impressions": -31.15,
+    "clicks": -38,
+    "conversions": -54.28,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "PMax - Smart Shopping - Denmark",
-      "spend": 2990.15,
-      "impressions": 29161,
-      "clicks": 1142,
-      "conversions": 107,
+      "spend": 3014.66,
+      "impressions": 29448,
+      "clicks": 1155,
+      "conversions": 108,
       "phone_calls": 0,
-      "cpc": 2.62,
-      "cost_per_conversion": 27.95
-    },
-    {
-      "name": "PMax: Smart Shopping - Netherlands",
-      "spend": 1185.31,
-      "impressions": 26662,
-      "clicks": 715,
-      "conversions": 49,
-      "phone_calls": 0,
-      "cpc": 1.66,
-      "cost_per_conversion": 24.19
+      "cpc": 2.61,
+      "cost_per_conversion": 27.91
     },
     {
       "name": "PMax - Smart Shopping - Germany",
-      "spend": 1151.38,
-      "impressions": 20404,
-      "clicks": 484,
+      "spend": 1204.44,
+      "impressions": 20953,
+      "clicks": 496,
       "conversions": 24,
       "phone_calls": 0,
-      "cpc": 2.38,
-      "cost_per_conversion": 47.97
+      "cpc": 2.43,
+      "cost_per_conversion": 50.18
+    },
+    {
+      "name": "PMax: Smart Shopping - Netherlands",
+      "spend": 1196,
+      "impressions": 27113,
+      "clicks": 721,
+      "conversions": 49,
+      "phone_calls": 0,
+      "cpc": 1.66,
+      "cost_per_conversion": 24.41
     },
     {
       "name": "Sn?re-b?nd.dk Shopping - Low2 Priority",
-      "spend": 1037.39,
-      "impressions": 24842,
-      "clicks": 334,
+      "spend": 1080.5,
+      "impressions": 25545,
+      "clicks": 342,
       "conversions": 26,
       "phone_calls": 0,
-      "cpc": 3.11,
-      "cost_per_conversion": 39.9
+      "cpc": 3.16,
+      "cost_per_conversion": 41.56
     },
     {
       "name": "PMax: Smart Shopping - Sweden",
-      "spend": 650.23,
-      "impressions": 11247,
-      "clicks": 335,
-      "conversions": 29,
+      "spend": 653.42,
+      "impressions": 11341,
+      "clicks": 338,
+      "conversions": 30,
       "phone_calls": 0,
-      "cpc": 1.94,
-      "cost_per_conversion": 22.42
+      "cpc": 1.93,
+      "cost_per_conversion": 21.78
     },
     {
       "name": "PMax: Smart Shopping - Norway",
-      "spend": 310.24,
-      "impressions": 2141,
-      "clicks": 109,
+      "spend": 313.77,
+      "impressions": 2164,
+      "clicks": 110,
       "conversions": 16,
       "phone_calls": 0,
       "cpc": 2.85,
-      "cost_per_conversion": 19.39
+      "cost_per_conversion": 19.61
     },
     {
       "name": "Feetunique.fr",
-      "spend": 301.38,
-      "impressions": 3549,
-      "clicks": 160,
+      "spend": 302.35,
+      "impressions": 3610,
+      "clicks": 161,
       "conversions": 11,
       "phone_calls": 0,
       "cpc": 1.88,
-      "cost_per_conversion": 27.4
+      "cost_per_conversion": 27.49
     },
     {
       "name": "PMax: Smart Shopping - FR",
-      "spend": 269.63,
-      "impressions": 4649,
-      "clicks": 178,
-      "conversions": 13,
+      "spend": 283.99,
+      "impressions": 4932,
+      "clicks": 186,
+      "conversions": 14,
       "phone_calls": 0,
-      "cpc": 1.51,
-      "cost_per_conversion": 20.74
+      "cpc": 1.53,
+      "cost_per_conversion": 20.28
     }
   ],
   "daily": {
@@ -349,6 +349,16 @@
         "phone_calls": 0,
         "cpc": 2.25,
         "cost_per_conversion": 31.84
+      },
+      {
+        "day": 24,
+        "spend": 153.43,
+        "impressions": 2451,
+        "clicks": 52,
+        "conversions": 3,
+        "phone_calls": 0,
+        "cpc": 2.95,
+        "cost_per_conversion": 51.14
       }
     ],
     "last_month": [
