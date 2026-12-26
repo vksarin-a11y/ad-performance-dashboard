@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261224",
+    "mtd_end": "20261225",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-26T04:20:20.234Z",
+  "updated_at": "2026-12-26T05:20:21.059Z",
   "metrics": {
-    "spend": 531.22,
-    "impressions": 58501,
-    "clicks": 1265,
+    "spend": 552.44,
+    "impressions": 67001,
+    "clicks": 1340,
     "conversions": 6,
     "phone_calls": 1,
-    "cpc": 0.42,
-    "cost_per_conversion": 88.54
+    "cpc": 0.41,
+    "cost_per_conversion": 92.07
   },
   "previous_month": {
     "spend": 609.97,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 50.83
   },
   "comparison_pct": {
-    "spend": -12.91,
-    "impressions": 7.52,
-    "clicks": 42.29,
+    "spend": -9.43,
+    "impressions": 23.14,
+    "clicks": 50.73,
     "conversions": -50,
     "phone_calls": 0
   },
@@ -39,23 +39,23 @@
   "campaigns": [
     {
       "name": "P.Max - Mississauga",
-      "spend": 278.64,
-      "impressions": 40239,
-      "clicks": 714,
+      "spend": 298.86,
+      "impressions": 48556,
+      "clicks": 788,
       "conversions": 5,
       "phone_calls": 1,
-      "cpc": 0.39,
-      "cost_per_conversion": 55.73
+      "cpc": 0.38,
+      "cost_per_conversion": 59.77
     },
     {
       "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
-      "spend": 252.58,
-      "impressions": 18262,
-      "clicks": 551,
+      "spend": 253.57,
+      "impressions": 18445,
+      "clicks": 552,
       "conversions": 1,
       "phone_calls": 0,
       "cpc": 0.46,
-      "cost_per_conversion": 252.58
+      "cost_per_conversion": 253.57
     }
   ],
   "daily": {
@@ -239,6 +239,16 @@
         "phone_calls": 0,
         "cpc": 0.39,
         "cost_per_conversion": 24.34
+      },
+      {
+        "day": 25,
+        "spend": 21.22,
+        "impressions": 8500,
+        "clicks": 75,
+        "conversions": 0,
+        "phone_calls": 0,
+        "cpc": 0.28,
+        "cost_per_conversion": 0
       }
     ],
     "last_month": [
