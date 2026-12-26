@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-26T08:32:20.178Z",
+  "updated_at": "2026-12-26T09:32:18.481Z",
   "metrics": {
     "spend": 19045.71,
     "impressions": 58570,
     "clicks": 4281,
-    "conversions": 329.8,
+    "conversions": 330.84,
     "phone_calls": 0,
     "cpc": 4.45,
-    "cost_per_conversion": 57.75
+    "cost_per_conversion": 57.57
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -20.05,
     "impressions": -36.52,
     "clicks": -29.76,
-    "conversions": -37.94,
+    "conversions": -37.74,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -62,20 +62,20 @@
       "spend": 2859.22,
       "impressions": 3765,
       "clicks": 495,
-      "conversions": 60.72,
+      "conversions": 61.72,
       "phone_calls": 0,
       "cpc": 5.78,
-      "cost_per_conversion": 47.08
+      "cost_per_conversion": 46.32
     },
     {
       "name": "RSA | Performance Max",
       "spend": 2448.2,
       "impressions": 7598,
       "clicks": 539,
-      "conversions": 50.35,
+      "conversions": 50.39,
       "phone_calls": 0,
       "cpc": 4.54,
-      "cost_per_conversion": 48.62
+      "cost_per_conversion": 48.58
     },
     {
       "name": "RCG | Performance Max",
@@ -275,10 +275,10 @@
         "spend": 808.06,
         "impressions": 2417,
         "clicks": 202,
-        "conversions": 18.16,
+        "conversions": 19.16,
         "phone_calls": 0,
         "cpc": 4,
-        "cost_per_conversion": 44.51
+        "cost_per_conversion": 42.18
       },
       {
         "day": 17,
@@ -335,10 +335,10 @@
         "spend": 576.65,
         "impressions": 1981,
         "clicks": 137,
-        "conversions": 4.04,
+        "conversions": 4.08,
         "phone_calls": 0,
         "cpc": 4.21,
-        "cost_per_conversion": 142.68
+        "cost_per_conversion": 141.23
       },
       {
         "day": 23,
