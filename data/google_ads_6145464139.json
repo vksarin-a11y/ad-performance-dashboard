@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261224",
+    "mtd_end": "20261225",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-26T04:04:06.218Z",
+  "updated_at": "2026-12-26T05:04:07.259Z",
   "metrics": {
-    "spend": 963.86,
-    "impressions": 6612,
-    "clicks": 405,
+    "spend": 969.91,
+    "impressions": 6875,
+    "clicks": 409,
     "conversions": 47.71,
     "phone_calls": 0,
-    "cpc": 2.38,
-    "cost_per_conversion": 20.2
+    "cpc": 2.37,
+    "cost_per_conversion": 20.33
   },
   "previous_month": {
     "spend": 2288.93,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 24.99
   },
   "comparison_pct": {
-    "spend": -57.89,
-    "impressions": -45.9,
-    "clicks": -43.36,
+    "spend": -57.63,
+    "impressions": -43.74,
+    "clicks": -42.8,
     "conversions": -47.91,
     "phone_calls": null
   },
@@ -49,18 +49,18 @@
     },
     {
       "name": "AICG | P.Max | Combined",
-      "spend": 311.09,
-      "impressions": 5311,
-      "clicks": 149,
+      "spend": 317.14,
+      "impressions": 5546,
+      "clicks": 153,
       "conversions": 3.07,
       "phone_calls": 0,
-      "cpc": 2.09,
-      "cost_per_conversion": 101.21
+      "cpc": 2.07,
+      "cost_per_conversion": 103.18
     },
     {
       "name": "AICG | Search | Education & Membership",
       "spend": 299.99,
-      "impressions": 687,
+      "impressions": 715,
       "clicks": 75,
       "conversions": 4.39,
       "phone_calls": 0,
@@ -309,6 +309,16 @@
         "phone_calls": 0,
         "cpc": 2.57,
         "cost_per_conversion": 11.31
+      },
+      {
+        "day": 25,
+        "spend": 6.05,
+        "impressions": 263,
+        "clicks": 4,
+        "conversions": 0,
+        "phone_calls": 0,
+        "cpc": 1.51,
+        "cost_per_conversion": 0
       }
     ],
     "last_month": [
