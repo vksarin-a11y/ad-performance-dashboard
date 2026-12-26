@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-26T01:32:19.551Z",
+  "updated_at": "2026-12-26T02:32:19.231Z",
   "metrics": {
     "spend": 18612.51,
     "impressions": 55770,
     "clicks": 4187,
-    "conversions": 324.8,
+    "conversions": 325.01,
     "phone_calls": 0,
     "cpc": 4.45,
-    "cost_per_conversion": 57.3
+    "cost_per_conversion": 57.27
   },
   "previous_month": {
     "spend": 23821.19,
@@ -32,7 +32,7 @@
     "spend": -21.87,
     "impressions": -39.55,
     "clicks": -31.3,
-    "conversions": -38.88,
+    "conversions": -38.84,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -92,20 +92,20 @@
       "spend": 2068.86,
       "impressions": 3325,
       "clicks": 524,
-      "conversions": 30.66,
+      "conversions": 30.83,
       "phone_calls": 0,
       "cpc": 3.95,
-      "cost_per_conversion": 67.48
+      "cost_per_conversion": 67.11
     },
     {
       "name": "ARCG  | Performance Max",
       "spend": 1180.03,
       "impressions": 4877,
       "clicks": 163,
-      "conversions": 18.38,
+      "conversions": 18.42,
       "phone_calls": 0,
       "cpc": 7.24,
-      "cost_per_conversion": 64.21
+      "cost_per_conversion": 64.07
     },
     {
       "name": "Security | Search",
@@ -305,10 +305,10 @@
         "spend": 758.19,
         "impressions": 2224,
         "clicks": 160,
-        "conversions": 8.01,
+        "conversions": 8.05,
         "phone_calls": 0,
         "cpc": 4.74,
-        "cost_per_conversion": 94.7
+        "cost_per_conversion": 94.21
       },
       {
         "day": 20,
@@ -325,10 +325,10 @@
         "spend": 898.62,
         "impressions": 1983,
         "clicks": 165,
-        "conversions": 7.45,
+        "conversions": 7.62,
         "phone_calls": 0,
         "cpc": 5.45,
-        "cost_per_conversion": 120.62
+        "cost_per_conversion": 117.99
       },
       {
         "day": 22,
