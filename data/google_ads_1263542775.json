@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-27T12:32:42.902Z",
+  "updated_at": "2026-12-27T13:32:44.529Z",
   "metrics": {
     "spend": 2008.82,
-    "impressions": 3415,
+    "impressions": 3416,
     "clicks": 346,
     "conversions": 123,
     "phone_calls": 3,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -19.75,
-    "impressions": -27.03,
+    "impressions": -27.01,
     "clicks": -16.22,
     "conversions": 6.96,
     "phone_calls": 0
@@ -40,7 +40,7 @@
     {
       "name": "2025-RB | General Search - Location",
       "spend": 1204.14,
-      "impressions": 1350,
+      "impressions": 1351,
       "clicks": 150,
       "conversions": 68,
       "phone_calls": 3,
@@ -393,7 +393,7 @@
       {
         "day": 17,
         "spend": 120.81,
-        "impressions": 124,
+        "impressions": 125,
         "clicks": 18,
         "conversions": 6,
         "phone_calls": 0,
