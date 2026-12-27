@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261225",
+    "mtd_end": "20261226",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-26T19:27:55.729Z",
+  "updated_at": "2026-12-27T19:27:56.211Z",
   "metrics": {
-    "spend": 1059.58,
-    "impressions": 7459,
-    "clicks": 322,
+    "spend": 1050.81,
+    "impressions": 7455,
+    "clicks": 320,
     "conversions": 37,
     "phone_calls": 0,
-    "cpc": 3.29,
-    "cost_per_conversion": 28.64
+    "cpc": 3.28,
+    "cost_per_conversion": 28.4
   },
   "previous_month": {
     "spend": 1210.85,
@@ -29,9 +29,9 @@
     "cost_per_conversion": 26.32
   },
   "comparison_pct": {
-    "spend": -12.49,
-    "impressions": 3.96,
-    "clicks": 3.21,
+    "spend": -13.22,
+    "impressions": 3.9,
+    "clicks": 2.56,
     "conversions": -19.57,
     "phone_calls": null
   },
@@ -79,13 +79,13 @@
     },
     {
       "name": "RB - Performance Max Services",
-      "spend": 151.73,
-      "impressions": 2634,
-      "clicks": 88,
+      "spend": 142.95,
+      "impressions": 2630,
+      "clicks": 86,
       "conversions": 7,
       "phone_calls": 0,
-      "cpc": 1.72,
-      "cost_per_conversion": 21.68
+      "cpc": 1.66,
+      "cost_per_conversion": 20.42
     }
   ],
   "daily": {
@@ -273,7 +273,7 @@
       {
         "day": 22,
         "spend": 36.53,
-        "impressions": 334,
+        "impressions": 333,
         "clicks": 4,
         "conversions": 0,
         "phone_calls": 0,
@@ -282,18 +282,18 @@
       },
       {
         "day": 23,
-        "spend": 62.92,
+        "spend": 54.15,
         "impressions": 340,
-        "clicks": 18,
+        "clicks": 16,
         "conversions": 2,
         "phone_calls": 0,
-        "cpc": 3.5,
-        "cost_per_conversion": 31.46
+        "cpc": 3.38,
+        "cost_per_conversion": 27.07
       },
       {
         "day": 24,
         "spend": 52.74,
-        "impressions": 885,
+        "impressions": 882,
         "clicks": 31,
         "conversions": 1,
         "phone_calls": 0,
