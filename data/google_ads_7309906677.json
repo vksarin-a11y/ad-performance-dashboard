@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-27T13:20:44.593Z",
+  "updated_at": "2026-12-27T14:20:44.562Z",
   "metrics": {
     "spend": 8515.44,
     "impressions": 131957,
     "clicks": 3719,
-    "conversions": 297,
+    "conversions": 298,
     "phone_calls": 0,
     "cpc": 2.29,
-    "cost_per_conversion": 28.67
+    "cost_per_conversion": 28.58
   },
   "previous_month": {
     "spend": 12569.14,
@@ -32,7 +32,7 @@
     "spend": -32.25,
     "impressions": -27.38,
     "clicks": -34.29,
-    "conversions": -51.15,
+    "conversions": -50.99,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -62,10 +62,10 @@
       "spend": 1258.52,
       "impressions": 28127,
       "clicks": 764,
-      "conversions": 55,
+      "conversions": 56,
       "phone_calls": 0,
       "cpc": 1.65,
-      "cost_per_conversion": 22.88
+      "cost_per_conversion": 22.47
     },
     {
       "name": "Sn?re-b?nd.dk Shopping - Low2 Priority",
@@ -365,10 +365,10 @@
         "spend": 238.14,
         "impressions": 3461,
         "clicks": 102,
-        "conversions": 9,
+        "conversions": 10,
         "phone_calls": 0,
         "cpc": 2.33,
-        "cost_per_conversion": 26.46
+        "cost_per_conversion": 23.81
       },
       {
         "day": 26,
