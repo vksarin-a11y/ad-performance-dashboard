@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261225",
+    "mtd_end": "20261226",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-27T04:32:44.149Z",
+  "updated_at": "2026-12-27T05:32:46.099Z",
   "metrics": {
     "spend": 2008.82,
     "impressions": 3415,
     "clicks": 346,
-    "conversions": 122,
+    "conversions": 123,
     "phone_calls": 3,
     "cpc": 5.81,
-    "cost_per_conversion": 16.47
+    "cost_per_conversion": 16.33
   },
   "previous_month": {
     "spend": 2503.18,
@@ -32,7 +32,7 @@
     "spend": -19.75,
     "impressions": -27.03,
     "clicks": -16.22,
-    "conversions": 6.09,
+    "conversions": 6.96,
     "phone_calls": 0
   },
   "recommendation": "Performance is roughly in line with last month.",
@@ -52,10 +52,10 @@
       "spend": 302.21,
       "impressions": 915,
       "clicks": 74,
-      "conversions": 19,
+      "conversions": 20,
       "phone_calls": 0,
       "cpc": 4.08,
-      "cost_per_conversion": 15.91
+      "cost_per_conversion": 15.11
     },
     {
       "name": "2025-RB | Implants",
@@ -425,10 +425,10 @@
         "spend": 123.01,
         "impressions": 331,
         "clicks": 23,
-        "conversions": 4,
+        "conversions": 5,
         "phone_calls": 0,
         "cpc": 5.35,
-        "cost_per_conversion": 30.75
+        "cost_per_conversion": 24.6
       },
       {
         "day": 22,
