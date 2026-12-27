@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-27T07:20:44.769Z",
+  "updated_at": "2026-12-27T08:20:45.742Z",
   "metrics": {
     "spend": 8515.15,
-    "impressions": 131961,
+    "impressions": 131957,
     "clicks": 3718,
     "conversions": 296,
     "phone_calls": 0,
@@ -40,7 +40,7 @@
     {
       "name": "PMax - Smart Shopping - Denmark",
       "spend": 3166.01,
-      "impressions": 30845,
+      "impressions": 30843,
       "clicks": 1206,
       "conversions": 113,
       "phone_calls": 0,
@@ -70,7 +70,7 @@
     {
       "name": "Sn?re-b?nd.dk Shopping - Low2 Priority",
       "spend": 1178.76,
-      "impressions": 27301,
+      "impressions": 27299,
       "clicks": 378,
       "conversions": 29,
       "phone_calls": 0,
@@ -373,7 +373,7 @@
       {
         "day": 26,
         "spend": 227.87,
-        "impressions": 3395,
+        "impressions": 3391,
         "clicks": 107,
         "conversions": 8,
         "phone_calls": 0,
