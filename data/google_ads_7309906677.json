@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-28T10:20:44.703Z",
+  "updated_at": "2026-12-28T11:29:45.433Z",
   "metrics": {
     "spend": 8767.5,
-    "impressions": 137403,
+    "impressions": 137402,
     "clicks": 3849,
-    "conversions": 306,
+    "conversions": 307,
     "phone_calls": 0,
     "cpc": 2.28,
-    "cost_per_conversion": 28.65
+    "cost_per_conversion": 28.56
   },
   "previous_month": {
     "spend": 12569.14,
@@ -30,9 +30,9 @@
   },
   "comparison_pct": {
     "spend": -30.25,
-    "impressions": -24.38,
+    "impressions": -24.39,
     "clicks": -32,
-    "conversions": -49.67,
+    "conversions": -49.51,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -72,10 +72,10 @@
       "spend": 1212.8,
       "impressions": 28528,
       "clicks": 394,
-      "conversions": 32,
+      "conversions": 33,
       "phone_calls": 0,
       "cpc": 3.08,
-      "cost_per_conversion": 37.9
+      "cost_per_conversion": 36.75
     },
     {
       "name": "PMax: Smart Shopping - Sweden",
@@ -110,7 +110,7 @@
     {
       "name": "PMax: Smart Shopping - FR",
       "spend": 316.77,
-      "impressions": 5823,
+      "impressions": 5822,
       "clicks": 214,
       "conversions": 14,
       "phone_calls": 0,
@@ -315,10 +315,10 @@
         "spend": 379.73,
         "impressions": 4752,
         "clicks": 160,
-        "conversions": 16,
+        "conversions": 17,
         "phone_calls": 0,
         "cpc": 2.37,
-        "cost_per_conversion": 23.73
+        "cost_per_conversion": 22.34
       },
       {
         "day": 21,
@@ -333,7 +333,7 @@
       {
         "day": 22,
         "spend": 227.69,
-        "impressions": 4656,
+        "impressions": 4655,
         "clicks": 108,
         "conversions": 8,
         "phone_calls": 0,
