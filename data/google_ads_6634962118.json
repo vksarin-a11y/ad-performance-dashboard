@@ -5,14 +5,14 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261226",
+    "mtd_end": "20261227",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-27T19:27:56.211Z",
+  "updated_at": "2026-12-28T19:27:56.849Z",
   "metrics": {
     "spend": 1050.81,
-    "impressions": 7455,
+    "impressions": 7453,
     "clicks": 320,
     "conversions": 37,
     "phone_calls": 0,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -13.22,
-    "impressions": 3.9,
+    "impressions": 3.87,
     "clicks": 2.56,
     "conversions": -19.57,
     "phone_calls": null
@@ -80,7 +80,7 @@
     {
       "name": "RB - Performance Max Services",
       "spend": 142.95,
-      "impressions": 2630,
+      "impressions": 2628,
       "clicks": 86,
       "conversions": 7,
       "phone_calls": 0,
@@ -283,7 +283,7 @@
       {
         "day": 23,
         "spend": 54.15,
-        "impressions": 340,
+        "impressions": 338,
         "clicks": 16,
         "conversions": 2,
         "phone_calls": 0,
