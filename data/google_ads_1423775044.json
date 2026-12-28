@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-28T19:21:12.330Z",
+  "updated_at": "2026-12-28T20:21:12.276Z",
   "metrics": {
     "spend": 5608.52,
-    "impressions": 62605,
+    "impressions": 62596,
     "clicks": 1751,
     "conversions": 144,
     "phone_calls": 26,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": 13.63,
-    "impressions": -21.77,
+    "impressions": -21.78,
     "clicks": 7.29,
     "conversions": -11.11,
     "phone_calls": 4
@@ -70,7 +70,7 @@
     {
       "name": "P.Max - General Dentistry (Update)",
       "spend": 602.29,
-      "impressions": 29646,
+      "impressions": 29639,
       "clicks": 905,
       "conversions": 28.99,
       "phone_calls": 2,
@@ -90,7 +90,7 @@
     {
       "name": "P.Max - Same Day Crown (Update)",
       "spend": 335.81,
-      "impressions": 20867,
+      "impressions": 20865,
       "clicks": 345,
       "conversions": 11,
       "phone_calls": 0,
@@ -133,7 +133,7 @@
       {
         "day": 4,
         "spend": 295.71,
-        "impressions": 4101,
+        "impressions": 4094,
         "clicks": 85,
         "conversions": 9,
         "phone_calls": 2,
@@ -293,7 +293,7 @@
       {
         "day": 23,
         "spend": 173.15,
-        "impressions": 2502,
+        "impressions": 2500,
         "clicks": 66,
         "conversions": 4,
         "phone_calls": 0,
