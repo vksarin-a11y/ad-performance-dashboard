@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-29T20:20:44.039Z",
+  "updated_at": "2026-12-29T21:20:45.223Z",
   "metrics": {
     "spend": 9058.79,
     "impressions": 141479,
     "clicks": 3985,
-    "conversions": 321,
+    "conversions": 322,
     "phone_calls": 0,
     "cpc": 2.27,
-    "cost_per_conversion": 28.22
+    "cost_per_conversion": 28.13
   },
   "previous_month": {
     "spend": 12569.14,
@@ -32,7 +32,7 @@
     "spend": -27.93,
     "impressions": -22.14,
     "clicks": -29.59,
-    "conversions": -47.2,
+    "conversions": -47.04,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -82,10 +82,10 @@
       "spend": 681.29,
       "impressions": 12172,
       "clicks": 359,
-      "conversions": 34,
+      "conversions": 35,
       "phone_calls": 0,
       "cpc": 1.9,
-      "cost_per_conversion": 20.04
+      "cost_per_conversion": 19.47
     },
     {
       "name": "PMax: Smart Shopping - Norway",
@@ -395,10 +395,10 @@
         "spend": 291.29,
         "impressions": 4077,
         "clicks": 136,
-        "conversions": 9,
+        "conversions": 10,
         "phone_calls": 0,
         "cpc": 2.14,
-        "cost_per_conversion": 32.37
+        "cost_per_conversion": 29.13
       }
     ],
     "last_month": [
