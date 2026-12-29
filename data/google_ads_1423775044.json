@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20261201",
-    "mtd_end": "20261227",
+    "mtd_end": "20261228",
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-29T04:21:12.669Z",
+  "updated_at": "2026-12-29T05:21:11.601Z",
   "metrics": {
-    "spend": 5608.52,
-    "impressions": 62596,
-    "clicks": 1751,
-    "conversions": 144,
-    "phone_calls": 26,
-    "cpc": 3.2,
-    "cost_per_conversion": 38.95
+    "spend": 5791.73,
+    "impressions": 65398,
+    "clicks": 1823,
+    "conversions": 150,
+    "phone_calls": 27,
+    "cpc": 3.18,
+    "cost_per_conversion": 38.61
   },
   "previous_month": {
     "spend": 4935.77,
@@ -29,73 +29,73 @@
     "cost_per_conversion": 30.47
   },
   "comparison_pct": {
-    "spend": 13.63,
-    "impressions": -21.78,
-    "clicks": 7.29,
-    "conversions": -11.11,
-    "phone_calls": 4
+    "spend": 17.34,
+    "impressions": -18.28,
+    "clicks": 11.7,
+    "conversions": -7.41,
+    "phone_calls": 8
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
   "campaigns": [
     {
       "name": "RB - General Dentistry",
-      "spend": 2367.61,
-      "impressions": 2799,
-      "clicks": 187,
-      "conversions": 45,
+      "spend": 2418.79,
+      "impressions": 2938,
+      "clicks": 194,
+      "conversions": 47,
       "phone_calls": 0,
-      "cpc": 12.66,
-      "cost_per_conversion": 52.61
-    },
-    {
-      "name": "RB - Call Only Campaign",
-      "spend": 922.77,
-      "impressions": 364,
-      "clicks": 70,
-      "conversions": 24,
-      "phone_calls": 23,
-      "cpc": 13.18,
-      "cost_per_conversion": 38.45
+      "cpc": 12.47,
+      "cost_per_conversion": 51.46
     },
     {
       "name": "RB - Dental Emergency",
-      "spend": 922.06,
-      "impressions": 1370,
-      "clicks": 56,
+      "spend": 957.29,
+      "impressions": 1437,
+      "clicks": 57,
       "conversions": 22,
       "phone_calls": 1,
-      "cpc": 16.47,
-      "cost_per_conversion": 41.91
+      "cpc": 16.79,
+      "cost_per_conversion": 43.51
+    },
+    {
+      "name": "RB - Call Only Campaign",
+      "spend": 930.87,
+      "impressions": 378,
+      "clicks": 72,
+      "conversions": 25,
+      "phone_calls": 23,
+      "cpc": 12.93,
+      "cost_per_conversion": 37.23
     },
     {
       "name": "P.Max - General Dentistry (Update)",
-      "spend": 602.29,
-      "impressions": 29639,
-      "clicks": 905,
-      "conversions": 28.99,
-      "phone_calls": 2,
-      "cpc": 0.67,
-      "cost_per_conversion": 20.78
+      "spend": 660.67,
+      "impressions": 29992,
+      "clicks": 920,
+      "conversions": 31.99,
+      "phone_calls": 3,
+      "cpc": 0.72,
+      "cost_per_conversion": 20.65
     },
     {
       "name": "P.Max - Invisalign (Update)",
-      "spend": 457.95,
-      "impressions": 7559,
-      "clicks": 188,
+      "spend": 478.35,
+      "impressions": 8350,
+      "clicks": 204,
       "conversions": 13,
       "phone_calls": 0,
-      "cpc": 2.44,
-      "cost_per_conversion": 35.23
+      "cpc": 2.34,
+      "cost_per_conversion": 36.8
     },
     {
       "name": "P.Max - Same Day Crown (Update)",
-      "spend": 335.81,
-      "impressions": 20865,
-      "clicks": 345,
+      "spend": 345.74,
+      "impressions": 22303,
+      "clicks": 376,
       "conversions": 11,
       "phone_calls": 0,
-      "cpc": 0.97,
-      "cost_per_conversion": 30.52
+      "cpc": 0.92,
+      "cost_per_conversion": 31.42
     }
   ],
   "daily": {
@@ -329,6 +329,16 @@
         "phone_calls": 0,
         "cpc": 4.21,
         "cost_per_conversion": 88.32
+      },
+      {
+        "day": 28,
+        "spend": 183.21,
+        "impressions": 2802,
+        "clicks": 72,
+        "conversions": 6,
+        "phone_calls": 1,
+        "cpc": 2.54,
+        "cost_per_conversion": 30.54
       }
     ],
     "last_month": [
@@ -583,7 +593,7 @@
         "cost_per_conversion": 88.99
       }
     ],
-    "mtd_phone_calls": 26,
+    "mtd_phone_calls": 27,
     "prev_month_phone_calls": 25
   }
 }
