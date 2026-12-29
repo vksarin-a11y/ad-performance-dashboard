@@ -9,10 +9,10 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-29T20:04:07.204Z",
+  "updated_at": "2026-12-29T21:04:06.408Z",
   "metrics": {
     "spend": 1097.95,
-    "impressions": 9140,
+    "impressions": 9141,
     "clicks": 441,
     "conversions": 48.71,
     "phone_calls": 0,
@@ -30,7 +30,7 @@
   },
   "comparison_pct": {
     "spend": -52.03,
-    "impressions": -25.21,
+    "impressions": -25.2,
     "clicks": -38.32,
     "conversions": -46.82,
     "phone_calls": null
@@ -60,7 +60,7 @@
     {
       "name": "AICG | P.Max | Combined",
       "spend": 356.03,
-      "impressions": 7539,
+      "impressions": 7540,
       "clicks": 168,
       "conversions": 3.07,
       "phone_calls": 0,
@@ -343,7 +343,7 @@
       {
         "day": 28,
         "spend": 57.16,
-        "impressions": 345,
+        "impressions": 346,
         "clicks": 11,
         "conversions": 1,
         "phone_calls": 0,
