@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-29T23:21:11.705Z",
+  "updated_at": "2026-12-30T00:21:12.464Z",
   "metrics": {
     "spend": 5791.73,
     "impressions": 65398,
     "clicks": 1823,
-    "conversions": 150,
+    "conversions": 151,
     "phone_calls": 27,
     "cpc": 3.18,
-    "cost_per_conversion": 38.61
+    "cost_per_conversion": 38.36
   },
   "previous_month": {
     "spend": 4935.77,
@@ -32,7 +32,7 @@
     "spend": 17.34,
     "impressions": -18.28,
     "clicks": 11.7,
-    "conversions": -7.41,
+    "conversions": -6.79,
     "phone_calls": 8
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -72,10 +72,10 @@
       "spend": 660.67,
       "impressions": 29992,
       "clicks": 920,
-      "conversions": 31.99,
+      "conversions": 32.99,
       "phone_calls": 3,
       "cpc": 0.72,
-      "cost_per_conversion": 20.65
+      "cost_per_conversion": 20.03
     },
     {
       "name": "P.Max - Invisalign (Update)",
@@ -185,10 +185,10 @@
         "spend": 250.39,
         "impressions": 1664,
         "clicks": 69,
-        "conversions": 10,
+        "conversions": 11,
         "phone_calls": 1,
         "cpc": 3.63,
-        "cost_per_conversion": 25.04
+        "cost_per_conversion": 22.76
       },
       {
         "day": 11,
