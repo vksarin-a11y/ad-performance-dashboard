@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-30T08:21:12.852Z",
+  "updated_at": "2026-12-30T09:21:12.209Z",
   "metrics": {
     "spend": 6032.56,
     "impressions": 67139,
     "clicks": 1880,
-    "conversions": 160,
+    "conversions": 161,
     "phone_calls": 28,
     "cpc": 3.21,
-    "cost_per_conversion": 37.7
+    "cost_per_conversion": 37.47
   },
   "previous_month": {
     "spend": 4935.77,
@@ -32,7 +32,7 @@
     "spend": 22.22,
     "impressions": -16.1,
     "clicks": 15.2,
-    "conversions": -1.23,
+    "conversions": -0.62,
     "phone_calls": 12
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -42,10 +42,10 @@
       "spend": 2518.58,
       "impressions": 3010,
       "clicks": 199,
-      "conversions": 49,
+      "conversions": 50,
       "phone_calls": 0,
       "cpc": 12.66,
-      "cost_per_conversion": 51.4
+      "cost_per_conversion": 50.37
     },
     {
       "name": "RB - Dental Emergency",
@@ -315,10 +315,10 @@
         "spend": 102.49,
         "impressions": 2474,
         "clicks": 68,
-        "conversions": 0,
+        "conversions": 1,
         "phone_calls": 0,
         "cpc": 1.51,
-        "cost_per_conversion": 0
+        "cost_per_conversion": 102.49
       },
       {
         "day": 26,
