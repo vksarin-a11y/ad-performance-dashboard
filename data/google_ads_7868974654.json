@@ -9,15 +9,15 @@
     "prev_month_start": "20261101",
     "prev_month_end": "20261130"
   },
-  "updated_at": "2026-12-31T09:32:19.894Z",
+  "updated_at": "2026-12-31T10:32:19.625Z",
   "metrics": {
     "spend": 23335.2,
     "impressions": 86960,
-    "clicks": 5187,
-    "conversions": 388.71,
+    "clicks": 5185,
+    "conversions": 389.71,
     "phone_calls": 0,
     "cpc": 4.5,
-    "cost_per_conversion": 60.03
+    "cost_per_conversion": 59.88
   },
   "previous_month": {
     "spend": 23821.19,
@@ -31,8 +31,8 @@
   "comparison_pct": {
     "spend": -2.04,
     "impressions": -5.74,
-    "clicks": -14.9,
-    "conversions": -26.85,
+    "clicks": -14.93,
+    "conversions": -26.66,
     "phone_calls": null
   },
   "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
@@ -51,7 +51,7 @@
       "name": "Bundle | Performance Max",
       "spend": 3822.57,
       "impressions": 23934,
-      "clicks": 1045,
+      "clicks": 1044,
       "conversions": 52.08,
       "phone_calls": 0,
       "cpc": 3.66,
@@ -81,11 +81,11 @@
       "name": "RCG | Performance Max",
       "spend": 2748.59,
       "impressions": 21424,
-      "clicks": 567,
-      "conversions": 51.25,
+      "clicks": 566,
+      "conversions": 52.25,
       "phone_calls": 0,
-      "cpc": 4.85,
-      "cost_per_conversion": 53.64
+      "cpc": 4.86,
+      "cost_per_conversion": 52.61
     },
     {
       "name": "Bundle | Search",
@@ -394,10 +394,10 @@
         "day": 28,
         "spend": 876.51,
         "impressions": 7234,
-        "clicks": 215,
+        "clicks": 213,
         "conversions": 4.83,
         "phone_calls": 0,
-        "cpc": 4.08,
+        "cpc": 4.12,
         "cost_per_conversion": 181.35
       },
       {
@@ -415,10 +415,10 @@
         "spend": 826.06,
         "impressions": 4453,
         "clicks": 188,
-        "conversions": 12,
+        "conversions": 13,
         "phone_calls": 0,
         "cpc": 4.39,
-        "cost_per_conversion": 68.84
+        "cost_per_conversion": 63.54
       }
     ],
     "last_month": [
