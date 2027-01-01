@@ -4,13 +4,22 @@
   "account_manager": "Bank",
   "platform": "google_ads",
   "period": {
-    "mtd_start": "20261201",
-    "mtd_end": "20261230",
-    "prev_month_start": "20261101",
-    "prev_month_end": "20261130"
+    "mtd_start": "20270101",
+    "mtd_end": "20261231",
+    "prev_month_start": "20261201",
+    "prev_month_end": "20261231"
   },
-  "updated_at": "2027-01-01T04:44:25.507Z",
+  "updated_at": "2027-01-01T05:44:24.411Z",
   "metrics": {
+    "spend": 0,
+    "impressions": 0,
+    "clicks": 0,
+    "conversions": 0,
+    "phone_calls": 0,
+    "cpc": 0,
+    "cost_per_conversion": 0
+  },
+  "previous_month": {
     "spend": 2428.59,
     "impressions": 4848,
     "clicks": 1100,
@@ -19,67 +28,18 @@
     "cpc": 2.21,
     "cost_per_conversion": 42.61
   },
-  "previous_month": {
-    "spend": 3544.75,
-    "impressions": 7354,
-    "clicks": 1244,
-    "conversions": 72,
-    "phone_calls": 5,
-    "cpc": 2.85,
-    "cost_per_conversion": 49.23
-  },
   "comparison_pct": {
-    "spend": -31.49,
-    "impressions": -34.08,
-    "clicks": -11.58,
-    "conversions": -20.83,
-    "phone_calls": -60
+    "spend": -100,
+    "impressions": -100,
+    "clicks": -100,
+    "conversions": -100,
+    "phone_calls": -100
   },
   "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
-  "campaigns": [
-    {
-      "name": "RB - Search l Dental Location (New)",
-      "spend": 981.33,
-      "impressions": 2219,
-      "clicks": 517,
-      "conversions": 27,
-      "phone_calls": 0,
-      "cpc": 1.9,
-      "cost_per_conversion": 36.35
-    },
-    {
-      "name": "RB - Search l Dental Check Up & Clean",
-      "spend": 847.49,
-      "impressions": 1576,
-      "clicks": 246,
-      "conversions": 17,
-      "phone_calls": 0,
-      "cpc": 3.45,
-      "cost_per_conversion": 49.85
-    },
-    {
-      "name": "RB - Search l Dental Implants",
-      "spend": 335.57,
-      "impressions": 412,
-      "clicks": 147,
-      "conversions": 6,
-      "phone_calls": 0,
-      "cpc": 2.28,
-      "cost_per_conversion": 55.93
-    },
-    {
-      "name": "RB -  Search l Dental Crowns",
-      "spend": 264.2,
-      "impressions": 641,
-      "clicks": 190,
-      "conversions": 7,
-      "phone_calls": 2,
-      "cpc": 1.39,
-      "cost_per_conversion": 37.74
-    }
-  ],
+  "campaigns": [],
   "daily": {
-    "this_month": [
+    "this_month": [],
+    "last_month": [
       {
         "day": 1,
         "spend": 179.23,
@@ -221,219 +181,7 @@
         "cost_per_conversion": 83.87
       }
     ],
-    "last_month": [
-      {
-        "day": 2,
-        "spend": 230.84,
-        "impressions": 379,
-        "clicks": 56,
-        "conversions": 5,
-        "phone_calls": 0,
-        "cpc": 4.12,
-        "cost_per_conversion": 46.17
-      },
-      {
-        "day": 3,
-        "spend": 220.27,
-        "impressions": 430,
-        "clicks": 57,
-        "conversions": 5,
-        "phone_calls": 0,
-        "cpc": 3.86,
-        "cost_per_conversion": 44.05
-      },
-      {
-        "day": 4,
-        "spend": 208.88,
-        "impressions": 373,
-        "clicks": 55,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 3.8,
-        "cost_per_conversion": 104.44
-      },
-      {
-        "day": 5,
-        "spend": 120.95,
-        "impressions": 345,
-        "clicks": 51,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 2.37,
-        "cost_per_conversion": 120.95
-      },
-      {
-        "day": 6,
-        "spend": 208.08,
-        "impressions": 344,
-        "clicks": 48,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 4.34,
-        "cost_per_conversion": 208.08
-      },
-      {
-        "day": 9,
-        "spend": 205.46,
-        "impressions": 331,
-        "clicks": 52,
-        "conversions": 8,
-        "phone_calls": 2,
-        "cpc": 3.95,
-        "cost_per_conversion": 25.68
-      },
-      {
-        "day": 10,
-        "spend": 172.08,
-        "impressions": 454,
-        "clicks": 70,
-        "conversions": 3,
-        "phone_calls": 0,
-        "cpc": 2.46,
-        "cost_per_conversion": 57.36
-      },
-      {
-        "day": 11,
-        "spend": 141.54,
-        "impressions": 294,
-        "clicks": 59,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 2.4,
-        "cost_per_conversion": 70.77
-      },
-      {
-        "day": 12,
-        "spend": 137.82,
-        "impressions": 390,
-        "clicks": 71,
-        "conversions": 5,
-        "phone_calls": 0,
-        "cpc": 1.94,
-        "cost_per_conversion": 27.56
-      },
-      {
-        "day": 13,
-        "spend": 180.63,
-        "impressions": 374,
-        "clicks": 61,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 2.96,
-        "cost_per_conversion": 90.31
-      },
-      {
-        "day": 16,
-        "spend": 121.17,
-        "impressions": 308,
-        "clicks": 44,
-        "conversions": 4,
-        "phone_calls": 0,
-        "cpc": 2.75,
-        "cost_per_conversion": 30.29
-      },
-      {
-        "day": 17,
-        "spend": 153.94,
-        "impressions": 320,
-        "clicks": 62,
-        "conversions": 5,
-        "phone_calls": 1,
-        "cpc": 2.48,
-        "cost_per_conversion": 30.79
-      },
-      {
-        "day": 18,
-        "spend": 134.3,
-        "impressions": 376,
-        "clicks": 65,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 2.07,
-        "cost_per_conversion": 67.15
-      },
-      {
-        "day": 19,
-        "spend": 150.12,
-        "impressions": 377,
-        "clicks": 71,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 2.11,
-        "cost_per_conversion": 75.06
-      },
-      {
-        "day": 20,
-        "spend": 173.19,
-        "impressions": 402,
-        "clicks": 66,
-        "conversions": 7,
-        "phone_calls": 2,
-        "cpc": 2.62,
-        "cost_per_conversion": 24.74
-      },
-      {
-        "day": 23,
-        "spend": 232.94,
-        "impressions": 438,
-        "clicks": 83,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 2.81,
-        "cost_per_conversion": 116.47
-      },
-      {
-        "day": 24,
-        "spend": 208.13,
-        "impressions": 480,
-        "clicks": 89,
-        "conversions": 7,
-        "phone_calls": 0,
-        "cpc": 2.34,
-        "cost_per_conversion": 29.73
-      },
-      {
-        "day": 25,
-        "spend": 195.13,
-        "impressions": 242,
-        "clicks": 69,
-        "conversions": 5,
-        "phone_calls": 0,
-        "cpc": 2.83,
-        "cost_per_conversion": 39.03
-      },
-      {
-        "day": 26,
-        "spend": 168.38,
-        "impressions": 298,
-        "clicks": 59,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 2.85,
-        "cost_per_conversion": 168.38
-      },
-      {
-        "day": 27,
-        "spend": 138.42,
-        "impressions": 282,
-        "clicks": 37,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 3.74,
-        "cost_per_conversion": 69.21
-      },
-      {
-        "day": 30,
-        "spend": 42.48,
-        "impressions": 117,
-        "clicks": 19,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 2.24,
-        "cost_per_conversion": 42.48
-      }
-    ],
-    "mtd_phone_calls": 2,
-    "prev_month_phone_calls": 5
+    "mtd_phone_calls": 0,
+    "prev_month_phone_calls": 2
   }
 }
