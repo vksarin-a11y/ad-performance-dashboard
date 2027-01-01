@@ -4,62 +4,42 @@
   "account_manager": "Pisey",
   "platform": "google_ads",
   "period": {
-    "mtd_start": "20261201",
-    "mtd_end": "20261230",
-    "prev_month_start": "20261101",
-    "prev_month_end": "20261130"
+    "mtd_start": "20270101",
+    "mtd_end": "20261231",
+    "prev_month_start": "20261201",
+    "prev_month_end": "20261231"
   },
-  "updated_at": "2027-01-01T04:20:20.580Z",
+  "updated_at": "2027-01-01T05:20:21.262Z",
   "metrics": {
-    "spend": 560.3,
-    "impressions": 68025,
-    "clicks": 1350,
-    "conversions": 8,
-    "phone_calls": 1,
-    "cpc": 0.42,
-    "cost_per_conversion": 70.04
+    "spend": 0,
+    "impressions": 0,
+    "clicks": 0,
+    "conversions": 0,
+    "phone_calls": 0,
+    "cpc": 0,
+    "cost_per_conversion": 0
   },
   "previous_month": {
-    "spend": 609.97,
-    "impressions": 54409,
-    "clicks": 889,
-    "conversions": 12,
+    "spend": 577.42,
+    "impressions": 69057,
+    "clicks": 1365,
+    "conversions": 9,
     "phone_calls": 1,
-    "cpc": 0.69,
-    "cost_per_conversion": 50.83
+    "cpc": 0.42,
+    "cost_per_conversion": 64.16
   },
   "comparison_pct": {
-    "spend": -8.14,
-    "impressions": 25.03,
-    "clicks": 51.86,
-    "conversions": -33.33,
-    "phone_calls": 0
+    "spend": -100,
+    "impressions": -100,
+    "clicks": -100,
+    "conversions": -100,
+    "phone_calls": -100
   },
-  "recommendation": "Cost per conversion is up more than 20% vs last month ? review bids and targeting.",
-  "campaigns": [
-    {
-      "name": "P.Max - Mississauga",
-      "spend": 305.97,
-      "impressions": 49578,
-      "clicks": 797,
-      "conversions": 6,
-      "phone_calls": 1,
-      "cpc": 0.38,
-      "cost_per_conversion": 51
-    },
-    {
-      "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
-      "spend": 254.33,
-      "impressions": 18447,
-      "clicks": 553,
-      "conversions": 2,
-      "phone_calls": 0,
-      "cpc": 0.46,
-      "cost_per_conversion": 127.16
-    }
-  ],
+  "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
+  "campaigns": [],
   "daily": {
-    "this_month": [
+    "this_month": [],
+    "last_month": [
       {
         "day": 1,
         "spend": 58.22,
@@ -279,121 +259,19 @@
         "phone_calls": 0,
         "cpc": 0,
         "cost_per_conversion": 0
+      },
+      {
+        "day": 31,
+        "spend": 17.12,
+        "impressions": 1032,
+        "clicks": 15,
+        "conversions": 1,
+        "phone_calls": 0,
+        "cpc": 1.14,
+        "cost_per_conversion": 17.12
       }
     ],
-    "last_month": [
-      {
-        "day": 2,
-        "spend": 53.2,
-        "impressions": 3812,
-        "clicks": 48,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 1.11,
-        "cost_per_conversion": 26.6
-      },
-      {
-        "day": 3,
-        "spend": 38.15,
-        "impressions": 4104,
-        "clicks": 41,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 0.93,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 4,
-        "spend": 44.98,
-        "impressions": 4987,
-        "clicks": 67,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 0.67,
-        "cost_per_conversion": 44.98
-      },
-      {
-        "day": 5,
-        "spend": 63.66,
-        "impressions": 6859,
-        "clicks": 77,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 0.83,
-        "cost_per_conversion": 63.66
-      },
-      {
-        "day": 6,
-        "spend": 61.54,
-        "impressions": 1618,
-        "clicks": 21,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 2.93,
-        "cost_per_conversion": 30.77
-      },
-      {
-        "day": 9,
-        "spend": 34.31,
-        "impressions": 3312,
-        "clicks": 34,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 1.01,
-        "cost_per_conversion": 17.15
-      },
-      {
-        "day": 10,
-        "spend": 59.71,
-        "impressions": 7076,
-        "clicks": 100,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 0.6,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 11,
-        "spend": 68.32,
-        "impressions": 8871,
-        "clicks": 139,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 0.49,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 12,
-        "spend": 57.21,
-        "impressions": 3570,
-        "clicks": 52,
-        "conversions": 1,
-        "phone_calls": 1,
-        "cpc": 1.1,
-        "cost_per_conversion": 57.21
-      },
-      {
-        "day": 13,
-        "spend": 62.8,
-        "impressions": 4089,
-        "clicks": 87,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 0.72,
-        "cost_per_conversion": 31.4
-      },
-      {
-        "day": 16,
-        "spend": 66.09,
-        "impressions": 6111,
-        "clicks": 223,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 0.3,
-        "cost_per_conversion": 66.09
-      }
-    ],
-    "mtd_phone_calls": 1,
+    "mtd_phone_calls": 0,
     "prev_month_phone_calls": 1
   }
 }
