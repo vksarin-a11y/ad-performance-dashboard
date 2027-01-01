@@ -4,72 +4,42 @@
   "account_manager": "Pisey",
   "platform": "google_ads",
   "period": {
-    "mtd_start": "20261201",
-    "mtd_end": "20261230",
-    "prev_month_start": "20261101",
-    "prev_month_end": "20261130"
+    "mtd_start": "20270101",
+    "mtd_end": "20261231",
+    "prev_month_start": "20261201",
+    "prev_month_end": "20261231"
   },
-  "updated_at": "2027-01-01T04:04:06.476Z",
+  "updated_at": "2027-01-01T05:04:06.433Z",
   "metrics": {
-    "spend": 1154.77,
-    "impressions": 9426,
-    "clicks": 462,
-    "conversions": 51.71,
+    "spend": 0,
+    "impressions": 0,
+    "clicks": 0,
+    "conversions": 0,
     "phone_calls": 0,
-    "cpc": 2.5,
-    "cost_per_conversion": 22.33
+    "cpc": 0,
+    "cost_per_conversion": 0
   },
   "previous_month": {
-    "spend": 2288.93,
-    "impressions": 12221,
-    "clicks": 715,
-    "conversions": 91.59,
+    "spend": 1181.86,
+    "impressions": 9594,
+    "clicks": 469,
+    "conversions": 51.71,
     "phone_calls": 0,
-    "cpc": 3.2,
-    "cost_per_conversion": 24.99
+    "cpc": 2.52,
+    "cost_per_conversion": 22.86
   },
   "comparison_pct": {
-    "spend": -49.55,
-    "impressions": -22.87,
-    "clicks": -35.38,
-    "conversions": -43.54,
+    "spend": -100,
+    "impressions": -100,
+    "clicks": -100,
+    "conversions": -100,
     "phone_calls": null
   },
   "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
-  "campaigns": [
-    {
-      "name": "AICG | Search | Education & Membership",
-      "spend": 392.92,
-      "impressions": 988,
-      "clicks": 93,
-      "conversions": 4.39,
-      "phone_calls": 0,
-      "cpc": 4.22,
-      "cost_per_conversion": 89.4
-    },
-    {
-      "name": "AICG | Search | Branded",
-      "spend": 387.94,
-      "impressions": 652,
-      "clicks": 193,
-      "conversions": 42.25,
-      "phone_calls": 0,
-      "cpc": 2.01,
-      "cost_per_conversion": 9.18
-    },
-    {
-      "name": "AICG | P.Max | Combined",
-      "spend": 373.91,
-      "impressions": 7786,
-      "clicks": 176,
-      "conversions": 5.07,
-      "phone_calls": 0,
-      "cpc": 2.12,
-      "cost_per_conversion": 73.7
-    }
-  ],
+  "campaigns": [],
   "daily": {
-    "this_month": [
+    "this_month": [],
+    "last_month": [
       {
         "day": 1,
         "spend": 41,
@@ -369,308 +339,16 @@
         "phone_calls": 0,
         "cpc": 2.75,
         "cost_per_conversion": 9.64
-      }
-    ],
-    "last_month": [
+      },
       {
-        "day": 1,
-        "spend": 133.05,
-        "impressions": 714,
-        "clicks": 35,
+        "day": 31,
+        "spend": 27.09,
+        "impressions": 168,
+        "clicks": 7,
         "conversions": 0,
         "phone_calls": 0,
-        "cpc": 3.8,
+        "cpc": 3.87,
         "cost_per_conversion": 0
-      },
-      {
-        "day": 2,
-        "spend": 106.51,
-        "impressions": 267,
-        "clicks": 28,
-        "conversions": 1.2,
-        "phone_calls": 0,
-        "cpc": 3.8,
-        "cost_per_conversion": 88.76
-      },
-      {
-        "day": 3,
-        "spend": 59.04,
-        "impressions": 468,
-        "clicks": 17,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 3.47,
-        "cost_per_conversion": 59.04
-      },
-      {
-        "day": 4,
-        "spend": 162.08,
-        "impressions": 378,
-        "clicks": 32,
-        "conversions": 14.61,
-        "phone_calls": 0,
-        "cpc": 5.06,
-        "cost_per_conversion": 11.1
-      },
-      {
-        "day": 5,
-        "spend": 54.13,
-        "impressions": 308,
-        "clicks": 22,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 2.46,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 6,
-        "spend": 50.63,
-        "impressions": 522,
-        "clicks": 30,
-        "conversions": 1.53,
-        "phone_calls": 0,
-        "cpc": 1.69,
-        "cost_per_conversion": 33.17
-      },
-      {
-        "day": 7,
-        "spend": 88.14,
-        "impressions": 508,
-        "clicks": 24,
-        "conversions": 6,
-        "phone_calls": 0,
-        "cpc": 3.67,
-        "cost_per_conversion": 14.69
-      },
-      {
-        "day": 8,
-        "spend": 36.44,
-        "impressions": 321,
-        "clicks": 15,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 2.43,
-        "cost_per_conversion": 36.44
-      },
-      {
-        "day": 9,
-        "spend": 106.53,
-        "impressions": 422,
-        "clicks": 28,
-        "conversions": 10.47,
-        "phone_calls": 0,
-        "cpc": 3.8,
-        "cost_per_conversion": 10.17
-      },
-      {
-        "day": 10,
-        "spend": 74.44,
-        "impressions": 253,
-        "clicks": 29,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 2.57,
-        "cost_per_conversion": 74.44
-      },
-      {
-        "day": 11,
-        "spend": 108.34,
-        "impressions": 285,
-        "clicks": 26,
-        "conversions": 4.02,
-        "phone_calls": 0,
-        "cpc": 4.17,
-        "cost_per_conversion": 26.93
-      },
-      {
-        "day": 12,
-        "spend": 110.02,
-        "impressions": 405,
-        "clicks": 26,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 4.23,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 13,
-        "spend": 68.05,
-        "impressions": 449,
-        "clicks": 25,
-        "conversions": 6.97,
-        "phone_calls": 0,
-        "cpc": 2.72,
-        "cost_per_conversion": 9.76
-      },
-      {
-        "day": 14,
-        "spend": 57.98,
-        "impressions": 560,
-        "clicks": 23,
-        "conversions": 3,
-        "phone_calls": 0,
-        "cpc": 2.52,
-        "cost_per_conversion": 19.33
-      },
-      {
-        "day": 15,
-        "spend": 97.95,
-        "impressions": 587,
-        "clicks": 18,
-        "conversions": 0.14,
-        "phone_calls": 0,
-        "cpc": 5.44,
-        "cost_per_conversion": 701.2
-      },
-      {
-        "day": 16,
-        "spend": 175.95,
-        "impressions": 602,
-        "clicks": 36,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 4.89,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 17,
-        "spend": 144.96,
-        "impressions": 455,
-        "clicks": 30,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 4.83,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 18,
-        "spend": 69.77,
-        "impressions": 979,
-        "clicks": 32,
-        "conversions": 5,
-        "phone_calls": 0,
-        "cpc": 2.18,
-        "cost_per_conversion": 13.95
-      },
-      {
-        "day": 19,
-        "spend": 84.12,
-        "impressions": 831,
-        "clicks": 31,
-        "conversions": 5,
-        "phone_calls": 0,
-        "cpc": 2.71,
-        "cost_per_conversion": 16.82
-      },
-      {
-        "day": 20,
-        "spend": 67.89,
-        "impressions": 432,
-        "clicks": 17,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 3.99,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 21,
-        "spend": 53.92,
-        "impressions": 247,
-        "clicks": 13,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 4.15,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 22,
-        "spend": 48.69,
-        "impressions": 217,
-        "clicks": 8,
-        "conversions": 1,
-        "phone_calls": 0,
-        "cpc": 6.09,
-        "cost_per_conversion": 48.69
-      },
-      {
-        "day": 23,
-        "spend": 42.54,
-        "impressions": 222,
-        "clicks": 15,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 2.84,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 24,
-        "spend": 57.75,
-        "impressions": 298,
-        "clicks": 26,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 2.22,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 25,
-        "spend": 43.16,
-        "impressions": 187,
-        "clicks": 25,
-        "conversions": 2,
-        "phone_calls": 0,
-        "cpc": 1.73,
-        "cost_per_conversion": 21.58
-      },
-      {
-        "day": 26,
-        "spend": 26.81,
-        "impressions": 169,
-        "clicks": 22,
-        "conversions": 4.45,
-        "phone_calls": 0,
-        "cpc": 1.22,
-        "cost_per_conversion": 6.02
-      },
-      {
-        "day": 27,
-        "spend": 41.24,
-        "impressions": 220,
-        "clicks": 21,
-        "conversions": 0,
-        "phone_calls": 0,
-        "cpc": 1.96,
-        "cost_per_conversion": 0
-      },
-      {
-        "day": 28,
-        "spend": 36.46,
-        "impressions": 279,
-        "clicks": 13,
-        "conversions": 6,
-        "phone_calls": 0,
-        "cpc": 2.8,
-        "cost_per_conversion": 6.08
-      },
-      {
-        "day": 29,
-        "spend": 35.93,
-        "impressions": 281,
-        "clicks": 14,
-        "conversions": 10,
-        "phone_calls": 0,
-        "cpc": 2.57,
-        "cost_per_conversion": 3.59
-      },
-      {
-        "day": 30,
-        "spend": 46.41,
-        "impressions": 355,
-        "clicks": 34,
-        "conversions": 7.2,
-        "phone_calls": 0,
-        "cpc": 1.37,
-        "cost_per_conversion": 6.44
       }
     ],
     "mtd_phone_calls": 0,
