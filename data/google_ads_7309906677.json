@@ -9,7 +9,7 @@
     "prev_month_start": "20261201",
     "prev_month_end": "20261231"
   },
-  "updated_at": "2027-01-02T02:20:43.470Z",
+  "updated_at": "2027-01-02T03:20:43.185Z",
   "metrics": {
     "spend": 0,
     "impressions": 0,
@@ -23,10 +23,10 @@
     "spend": 9970.84,
     "impressions": 153110,
     "clicks": 4377,
-    "conversions": 361,
+    "conversions": 362,
     "phone_calls": 0,
     "cpc": 2.28,
-    "cost_per_conversion": 27.62
+    "cost_per_conversion": 27.54
   },
   "comparison_pct": {
     "spend": -100,
@@ -335,10 +335,10 @@
         "spend": 310.7,
         "impressions": 4257,
         "clicks": 139,
-        "conversions": 15,
+        "conversions": 16,
         "phone_calls": 0,
         "cpc": 2.24,
-        "cost_per_conversion": 20.71
+        "cost_per_conversion": 19.42
       },
       {
         "day": 31,
