@@ -5,19 +5,19 @@
   "platform": "google_ads",
   "period": {
     "mtd_start": "20270101",
-    "mtd_end": "20261231",
+    "mtd_end": "20270101",
     "prev_month_start": "20261201",
     "prev_month_end": "20261231"
   },
-  "updated_at": "2027-01-02T04:20:22.248Z",
+  "updated_at": "2027-01-02T05:20:21.740Z",
   "metrics": {
-    "spend": 0,
-    "impressions": 0,
-    "clicks": 0,
-    "conversions": 0,
+    "spend": 12.03,
+    "impressions": 1164,
+    "clicks": 27,
+    "conversions": 2,
     "phone_calls": 0,
-    "cpc": 0,
-    "cost_per_conversion": 0
+    "cpc": 0.45,
+    "cost_per_conversion": 6.02
   },
   "previous_month": {
     "spend": 577.42,
@@ -29,16 +29,48 @@
     "cost_per_conversion": 64.16
   },
   "comparison_pct": {
-    "spend": -100,
-    "impressions": -100,
-    "clicks": -100,
-    "conversions": -100,
+    "spend": -97.92,
+    "impressions": -98.31,
+    "clicks": -98.02,
+    "conversions": -77.78,
     "phone_calls": -100
   },
   "recommendation": "Conversions are down more than 20% vs last month ? check landing pages and ad copy.",
-  "campaigns": [],
+  "campaigns": [
+    {
+      "name": "P.Max - Mississauga",
+      "spend": 12.03,
+      "impressions": 1154,
+      "clicks": 27,
+      "conversions": 2,
+      "phone_calls": 0,
+      "cpc": 0.45,
+      "cost_per_conversion": 6.01
+    },
+    {
+      "name": "P.Max - (Oakville + Milton+ Brampton + Hamilton)",
+      "spend": 0,
+      "impressions": 10,
+      "clicks": 0,
+      "conversions": 0,
+      "phone_calls": 0,
+      "cpc": 0,
+      "cost_per_conversion": 0
+    }
+  ],
   "daily": {
-    "this_month": [],
+    "this_month": [
+      {
+        "day": 1,
+        "spend": 12.03,
+        "impressions": 1164,
+        "clicks": 27,
+        "conversions": 2,
+        "phone_calls": 0,
+        "cpc": 0.45,
+        "cost_per_conversion": 6.01
+      }
+    ],
     "last_month": [
       {
         "day": 1,
